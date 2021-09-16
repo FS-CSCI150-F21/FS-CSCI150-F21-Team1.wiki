@@ -23,7 +23,7 @@ The program is designed with two user categories in mind, the customer and resta
 
 # 4. Prioritization
 
-#5. Diagrams
+# 5. Diagrams
 
 ### 5.1 Use Case Diagram
 ### 5.2 Class Diagram
