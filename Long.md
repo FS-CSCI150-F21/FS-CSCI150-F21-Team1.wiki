@@ -5,7 +5,7 @@ The program is designed with two user categories in mind, the customer and resta
 
 ### 3.1 UI Requirements
 ### 3.2 Functional Requirements
-* ID: FR-L1 
+* ID: FR-L1 \
 **Raspberry Pi 4 Hardware** \
 _Description:_ This is the main computing \
 _Dependency_: None
