@@ -17,6 +17,21 @@ The program is designed with three user categories in mind, the customer and emp
 # 3. Requirements
 
 ### 3.1 UI Requirements
+- # Separate Portals
+     ***Home page will lead to three login pages for each user, Manager/Employee/Customer.***
+
+     ***Separate home pages for each type of user once logged in.***
+
+     ## Manager 
+     1. Admin page (employee information, information on expenses, inventory)
+     2. Management page (change layout of tables, remove items from menu)
+
+     ## Employee
+     1. Restaurant page (see orders, table reservations, seating layout, customer information)
+
+     ## Customer 
+     1. General page (see table reservations, wait times, menu, prices)
+
 ### 3.2 Functional Requirements
 ### 3.3 Non-functional Requirements
 
