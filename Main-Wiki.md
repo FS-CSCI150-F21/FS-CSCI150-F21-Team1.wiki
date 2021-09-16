@@ -2,7 +2,7 @@
 
 # 1 Introduction
 ### 1.1 Purpose
-This is a website service that allows interaction between customers and the restaurant, as well as providing privileged features for restaurant owners to manage their employees and resources. Through this website, a customer will be able to see how long their estimated time in queue to be served, and the managers will have access features such as managing tables, orders, employee wages, etc.
+This is a website service that allows interaction between customers and the restaurant employees, as well as providing privileged features for restaurant owners to manage their employees and resources. Through this website service, a customer will be able to see how long their estimated time in queue to be served, and the managers will have access features such as managing tables, orders, employee wages, etc.
 
 ### 1.2 Scope
 The program is designed with three user categories in mind, the customer and employee restaurant manager. The employee and manager level will require login credentials. The customer program will only have limited features relevant to a customer, such as ordering, payment, menu display, as well as an estimated service time. They employee software will have everything the use has, but also access to incoming orders, table reservations, inventory supply, assigned tasks, etc. The manager has access to all features and and privileged ones such as employee wages, table layout editing.
