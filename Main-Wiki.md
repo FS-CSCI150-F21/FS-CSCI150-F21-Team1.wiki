@@ -6,3 +6,25 @@ This is a website service that allows interaction between customers and the rest
 
 ### 1.2 Scope
 The program is designed with two user categories in mind, the customer and restaurant manager. The base program will only have limited features relevant to a customer, such as ordering, payment, menu display, as well as an estimated service time. The manager program requires a log in system and grants the user more features such as calculating employee wages, supply inventory, incoming orders, table reservations and layout, as well as all the features of the base program.
+
+# 2. Description
+
+### 2.1 Components
+
+### 2.2 Clients
+
+### 2.3 Database
+
+# 3. Requirements
+
+### 3.1 UI Requirements
+### 3.2 Functional Requirements
+### 3.3 Non-functional Requirements
+
+# 4. Prioritization
+
+#5. Diagrams
+
+### 5.1 Use Case Diagram
+### 5.2 Class Diagram
+### 5.3 Sequence Diagram
