@@ -19,3 +19,22 @@
 ### 5.1 Use Case Diagram
 ### 5.2 Class Diagram
 ### 5.3 Sequence Diagram
+
+
+| Date | Hardware | Back-end | Front-end |
+| ---- | -------- | -------- | --------- |
+| 09/16 |          |          |           |
+| 09/23 |          |          |           |
+| 09/30 |          |          |           |
+| 10/7 |          |          |           |
+| 10/14 |          |          |           |
+| 10/21 |          |          |           |
+| 10/28 |          |          |           |
+| 11/4 |          |          |           |
+| 11/11 |          |          |           |
+| 11/18 |          |          |           |
+| *11/15 (Thanks giving)* |          |          |           | 
+| 11/30 |              *Review and presentation preparation*  | > | < |  
+| 12/2 | Presentation |
+| 12/7 | Presentation |
+
