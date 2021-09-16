@@ -49,7 +49,7 @@ The program is designed with three user categories in mind, the customer and emp
 | 11/11 |          |          |           |
 | 11/18 |          |          |           |
 | *11/15 (Thanks giving)* |          |          |           | 
-| 11/30 |              *Review and presentation preparation*  | > | < |  
+| 11/30 |              *Review and presentation preparation*  | | |  
 | 12/2 | Presentation |
 | 12/7 | Presentation |
 
