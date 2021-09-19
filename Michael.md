@@ -1,18 +1,18 @@
 # Software Requirements Specifications (SRS)
-## Section 1: Introduction  
+# Section 1: Introduction  
 >1.1 Purpose  
 1.2 Scope  
 1.3 Definitions, acronyms, and abbreviations  
 1.4 References  
 1.5 Overview  
-## Section 2: Overall Description
+# Section 2: Overall Description
 >2.1 Product perspective  
 2.2 Product functions  
 2.3 User characteristics  
 2.4 Constraints  
 2.5 Assumptions and dependencies  
 2.6 Apportioning of requirements  
-## Section 3: Specific Requirements  
+# Section 3: Specific Requirements  
 >3.1 External interface requirements  
 3.1.1 User interfaces  
 3.1.2 Hardware interfaces  
