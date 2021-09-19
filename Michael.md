@@ -32,9 +32,19 @@
 
 ## 3.2 Functional Requirements
     3.2.1 Privilege Levels  
-        3.2.1.c Customer/Public  
+        3.2.1.c Customer/Public 
+            3.2.1.c.1 Reservation Maker - Shows table availability based on times   
+            3.2.1.c.2 Order Taker / Menu
+                3.2.1.c.2.1 Shows cost, picture, & description of items.
+                3.2.1.c.2.2 Enables form submission of item selections along with credit card information.  
         3.2.1.e Employee  
             3.2.1.e.1 All privileges of "Customer/Public" user class.  
+            3.2.1.e.2 Kitchen View  
+                3.2.1.e.2.1 Shows current orders to be made with their ingredients, cook time, and instructions.  
+            3.2.1.e.3 Inventory Tracker  
+                3.2.1.e.3.1 Calculates theoretical inventory left based on meals made and stock resupplied.  
+                3.2.1.e.3.2 Enables manual entries of supply levels.  
+                3.2.1.e.3.3 Records discrepancies between theoretical/calculated levels and manual observed levels to detect theft or inaccurate recipe implementation.  
         3.2.1.m Manager/Owner    
             3.2.1.m.1 All privileges of "Employee" user class.  
 
@@ -48,18 +58,4 @@
         3.4.4.3 Menu: pictures, costs, descriptions, item name, popularity (# of times ordered divided by number of item type ordered), type (beverage, appetizer, children's entree, entree, dessert)  
     3.4.5 Integrity constraints;  
     3.4.6 Data retention requirements.  
-
-To sort  
-    Reservation Maker
-        Shows available tables at times
-    Order Taker / Menu
-        Shows cost of items
-        Requires database
-    Form submission to place order
-    Kitchen View
-        Shows current orders to be made with their ingredients and cook time and instructions.
-    Inventory Tracker
-        Calculates theoretical inventory left based on meals made and stock resupplied.
-        Enables manual entries of supply levels.
-        Records discrepancies between theoretical/calculated levels and manual observed levels to detect theft or inaccurate recipe implementation.
 
