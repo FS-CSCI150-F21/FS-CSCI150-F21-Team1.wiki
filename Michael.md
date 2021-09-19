@@ -44,13 +44,13 @@
             3.2.1.m.1 All privileges of "Employee" user class.  
 
 ## 3.4 Logical Database Requirements  
-    3.4.1 Types of information used by various functions;  
-    3.4.2 Frequency of use;  
-    3.4.3 Accessing capabilities;  
-    3.4.4 Data entities and their relationships;  
-        3.4.4.1 Reservations: times, party size, and name.  
-        3.4.4.2 Orders: total cost and tip, menu items, date & time, party size, if made reservation then reservation data.  
-        3.4.4.3 Menu: pictures, costs, descriptions, item name, popularity (# of times ordered divided by number of item type ordered), type (beverage, appetizer, children's entree, entree, dessert)  
-    3.4.5 Integrity constraints;  
-    3.4.6 Data retention requirements.  
+### 3.4.1 Types of information used by various functions;  
+### 3.4.2 Frequency of use;  
+### 3.4.3 Accessing capabilities;  
+### 3.4.4 Data entities and their relationships;  
+    3.4.4.1 Reservations: times, party size, and name.  
+    3.4.4.2 Orders: total cost and tip, menu items, date & time, party size, if made reservation then reservation data.  
+    3.4.4.3 Menu: pictures, costs, descriptions, item name, popularity (# of times ordered divided by number of item type ordered), type (beverage, appetizer, children's entree, entree, dessert)  
+### 3.4.5 Integrity constraints;  
+### 3.4.6 Data retention requirements.  
 
