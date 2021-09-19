@@ -25,8 +25,8 @@
 3.5 Design constraints  
 3.6 Software system attributes  
 3.7 Other requirements  
-## 3.2 Functional Requirements
-    3.2.1 Privilege Levels  
+## 3.2 Functional Requirements  
+### 3.2.1 Privilege Levels  
         3.2.1.c Customer/Public 
             3.2.1.c.1 Reservation Maker - Shows table availability based on times   
             3.2.1.c.2 Order Taker / Menu
