@@ -13,9 +13,17 @@
 
 + ID: FR1 Database
 + ID: FR2 User registration
-+ ID: FR2 User registration
-+ ID: FR2 User registration
-+ ID: FR2 User registration
++ ID: FR3 User Log-in/ Log-out
++ ID: FR4 User (Manager) create/ edit menus
++ ID: FR5 User (Manager) manage/edit other users' role (manager/employee/customer)
++ ID: FR6 Employees' information Access (for Manager) - such as name info, schedule, salary, etc
++ ID: FR7 Daily orders'/ tables' information access (for Manager) 
++ ID: FR8 Current Order Access (for Manager/Employee)
++ ID: FR9 Current Order Access (for Manager/Employee)
++ ID: FR10 Inventory Access (for Manager/Employee)
++ ID: FR11 Order food (for Manager/Employee/Customer)
++ ID: FR12 Pay/Save Order (for Manager/Employee/Customer)
+
 
 ### 3.3 Non-functional Requirements
 
