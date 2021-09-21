@@ -12,7 +12,12 @@ _Dependency_: N/A \
 
 * ID: FR-L2 \
 **People Counting Algorithm** \
-_Description:_ Base algorithm courtesy of [saimj7's project repo](https://github.com/saimj7/People-Counting-in-Real-Time)  \
-_Dependency_: N/A \
+_Description:_ Detects as how many people cross a boundary line and how many people exit that boundary to determine the number of people in the restaurant at any given moment. Base python program algorithm courtesy of [saimj7's project repo](https://github.com/saimj7/People-Counting-in-Real-Time). \
+_Dependency_: FR-L1, Python, Python libraries: schedule, numpy, argparse, imutils, dlib, opencv-python, scipy.\
+
+* ID: FR-L3 \
+**Customer Wait Time Algorithm** \
+_Description:_ This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant.  \
+_Dependency_: FR-L2 \
 
 ### 3.3 Non-functional Requirements
