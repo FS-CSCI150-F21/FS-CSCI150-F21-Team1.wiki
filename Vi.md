@@ -10,6 +10,13 @@
 
 ### 3.1 UI Requirements
 ### 3.2 Functional Requirements
+
++ ID: FR1 Database
++ ID: FR2 User registration
++ ID: FR2 User registration
++ ID: FR2 User registration
++ ID: FR2 User registration
+
 ### 3.3 Non-functional Requirements
 
 # 4. Prioritization
