@@ -20,9 +20,10 @@
 ### 5.2 Class Diagram
 ### 5.3 Sequence Diagram
 
+<div align="center">
 
 | Date | Hardware | Back-end | Front-end |
-| ---- | -------- | -------- | --------- |
+| ----: | :--------: | :--------: | :---------: |
 | 09/16 |          |          |           |
 | 09/23 |          |          |           |
 | 09/30 |          |          |           |
@@ -33,8 +34,8 @@
 | 11/4 |          |          |           |
 | 11/11 |          |          |           |
 | 11/18 |          |          |           |
-| <td colspan=4> *11/15 (Thanks giving)* 
-| 11/30 | :              *Review and presentation preparation*  :
-| 12/2 | Presentation |
-| 12/7 | Presentation |
-
+| 11/15 |           *(Thanks giving)* |-|-
+| 11/30 |               Review and presentation preparation |-|-
+| 12/2 | Presentation |-|-
+| 12/7 | Presentation |-|-
+</div>
