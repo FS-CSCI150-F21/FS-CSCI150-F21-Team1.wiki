@@ -33,7 +33,7 @@
 | 11/4 |          |          |           |
 | 11/11 |          |          |           |
 | 11/18 |          |          |           |
-| <td colspan=1> *11/15 (Thanks giving)* 
+| <td colspan=3> *11/15 (Thanks giving)* 
 | 11/30 | :              *Review and presentation preparation*  : |||  
 | 12/2 | Presentation |
 | 12/7 | Presentation |
