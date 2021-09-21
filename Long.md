@@ -7,6 +7,12 @@ The program is designed with two user categories in mind, the customer and resta
 ### 3.2 Functional Requirements
 * ID: FR-L1 \
 **Raspberry Pi 4 Hardware** \
-_Description:_ This is the main computing \
-_Dependency_: None
+_Description:_ This is the main computing unit for the people detection feature. This project uses the Raspberry Pi 4 model B with 8GB RAM. The 4GB model will also be sufficient. The PiCam is also used as video stream input for the algorithm.\
+_Dependency_: N/A \
+
+* ID: FR-L2 \
+**People Counting Algorithm** \
+_Description:_ Base algorithm courtesy of [saimj7's project repo](https://github.com/saimj7/People-Counting-in-Real-Time)  \
+_Dependency_: N/A \
+
 ### 3.3 Non-functional Requirements
