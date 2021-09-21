@@ -17,7 +17,7 @@ _Dependency_: FR-L1, Python, Python libraries: schedule, numpy, argparse, imutil
 
 * ID: FR-L3 \
 **Customer Wait Time Algorithm** \
-_Description:_ This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant.  \
-_Dependency_: FR-L2 
+_Description:_ This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant. This will be shared with the database. \
+_Dependency_: FR-L2, [database dep]
 
 ### 3.3 Non-functional Requirements
