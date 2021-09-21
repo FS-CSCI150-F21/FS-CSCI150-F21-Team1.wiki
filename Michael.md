@@ -20,6 +20,37 @@
 3.5 Design constraints  
 3.6 Software system attributes  
 3.7 Other requirements  
+# Section 1: Introduction
+# Section 2: Overall Description
+## 2.1 Product Perspective  
+This product is independent and totally self-contained.  Although a Raspberry Pi is used to track people movement, it is considered a part of this system.  
+### 2.1.1 System Interfaces
+Raspberry Pi motion capture that tracks people.  Uses Python post method to communicate with web-server (Node).  
+HTTP web server.  Accesses database to modify and retrieve data.  
+### 2.1.2 User interfaces  
+Website is only user interface, but it is divided into three privilege levels: each with access to successively greater features.
+Customer:
+Home page
+Reservation page  
+Orders/Menu page  
+Login Portal
+
+Employee:  
+Enhanced Reservation page  
+Enhanced Orders/Menu  
+
+Manager/Owner:  
+
+
+### 2.1.3 Hardware interfaces;  
+Raspberry Pi motion capture.  [Long has most information.  Is video camera separately mentioned?]
+Shared Web Host - www.Heroku.com
+### 2.1.4 Software interfaces  
+### 2.1.5 Communications interfaces;  
+### 2.1.6 Memory;  
+### 2.1.7 Operations;  
+### 2.1.8 Site adaptation requirements  
+# Section 3: Specific Requirements
 ## 3.1 External interface requirements  
 ### 3.1.1 User interfaces  
 ### 3.1.2 Hardware interfaces  
