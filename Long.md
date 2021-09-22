@@ -12,7 +12,7 @@ _Dependency_: N/A
 
 * ID: FR-H2 \
 **People Counting Algorithm** \
-_Description:_ Detects as how many people cross a boundary line and how many people exit that boundary to determine the number of people in the restaurant at any given moment. Base python program algorithm courtesy of [saimj7's project repo](https://github.com/saimj7/People-Counting-in-Real-Time). \
+_Description:_ Detects as how many people cross a boundary line and how many people exit that boundary to determine the number of people in the restaurant at any given moment. Base python program algorithm courtesy of [saimj7's project repo](https://github.com/saimj7/People-Counting-in-Real-Time) under MIT licensing. \
 _Dependency_: FR-L1, Python, Python libraries: schedule, numpy, argparse, imutils, dlib, opencv-python, scipy.
 
 * ID: FR-H3 \
