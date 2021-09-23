@@ -28,7 +28,8 @@ Manager/Owner:
 
 
 ### 2.1.3 Hardware interfaces;  
-Raspberry pi 4 with Arducam camera module connected to server via wifi.
+Raspberry Pi motion capture.  [Long has most information.  Is video camera separately mentioned?]
+Shared Web Host - www.Heroku.com
 ### 2.1.4 Software interfaces  
 ### 2.1.5 Communications interfaces;  
 ### 2.1.6 Memory;  
@@ -135,7 +136,10 @@ Dependency:
 
 
 ### 3.3 Non-functional Requirements
-+ ID: NFR1 Password security: Password that the manager/admin uses should be a strong password (at least 8 characters,  at least 1 capital letter, at least 1 number, and at least 1 special character.)
++ ID: NFR1 Password security (for Manager/Employee) \
+Description: Password that the manager/Employee uses should be a strong password (at least 8 characters,  at least 1 capital letter, at least 1 number, and at least 1 special character.) \
+Rationale: A strong password ensures that no one can get into an employee/manager's respective account. \
+Dependency:
 
 # 4. Prioritization
 <div align="center">
