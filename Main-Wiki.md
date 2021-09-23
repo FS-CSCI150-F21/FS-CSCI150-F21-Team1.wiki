@@ -118,7 +118,7 @@ Dependency: FR1, FR3 \
 
 + ID: FR8 \
 **Current Orders Access (for Manager/Employee)** \
-Description: Users with manger and employee role can create a new order/table, access to current available table information such as number of customers and its orders, or to-go information such as food ordered, customer waiting time, to edit, add or delete the information \
+Description: Users with manager and employee role can create a new order/table, access to current available table information such as number of customers and its orders, or to-go information such as food ordered, customer waiting time, to edit, add or delete the information \
 Rationale: main function for manger and employee role users, which is to manage customers' order information\
 Dependency: FR1, FR3
 
