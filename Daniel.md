@@ -6,4 +6,4 @@ Pictures of food, and check boxes to easily submit order forms, and remove items
     3.3.1: Password security: Password that the manager/admin uses should be a strong password (at least 8 characters,  at least 1 capital letter, at least 1 number, and at least 1 special character.)
 
 
-    3.3.2: 
+    
