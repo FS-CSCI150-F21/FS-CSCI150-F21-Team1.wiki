@@ -28,8 +28,7 @@ Manager/Owner:
 
 
 ### 2.1.3 Hardware interfaces;  
-Raspberry Pi motion capture.  [Long has most information.  Is video camera separately mentioned?]
-Shared Web Host - www.Heroku.com
+Raspberry pi 4 with Arducam camera module connected to server via wifi.
 ### 2.1.4 Software interfaces  
 ### 2.1.5 Communications interfaces;  
 ### 2.1.6 Memory;  
