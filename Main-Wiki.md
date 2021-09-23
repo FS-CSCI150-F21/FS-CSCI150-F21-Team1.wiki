@@ -55,9 +55,10 @@ Dependency:
 
 + ID: FR2 \
 **User registration** \
-Description: Users are able to create a new account with a default role as a customer by providing first name, last name, email address, phone, id and password. \
-Rationale: to create an identification for the user \ 
-Dependency: FR1 
+   * Description: Users are able to create a new account with a default role as a customer by providing first name, last name, email address, phone, id and 
+   * password. \
+   * Rationale: to create an identification for the user \ 
+   * Dependency: FR1 
 
 + ID: FR3 \
 **User Log-in/ Log-out** \
