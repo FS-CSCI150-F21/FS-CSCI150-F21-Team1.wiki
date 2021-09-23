@@ -145,6 +145,11 @@ Dependency:
 Description: Password that the manager/Employee uses should be a strong password (at least 8 characters,  at least 1 capital letter, at least 1 number, and at least 1 special character.) \
 Rationale: A strong password ensures that no one can get into an employee/manager's respective account. \
 Dependency:
++ ID: NFR2 Real-Time Wait Time Estimates (for customers) \
+Description: The wait time estimate algorithm should update in real time or close to real time. \
+Rationale: Customers would want to know the current waiting time, so having the wait time estimate algorithm should update in real time or as close as possible to ensure the customer gets accurate information. \
+Dependencies: FR-H1, FR-H2, FR-H3
+
 
 # 4. Prioritization
 <div align="center">
