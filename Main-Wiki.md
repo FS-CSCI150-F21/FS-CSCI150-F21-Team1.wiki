@@ -43,16 +43,6 @@ The database will have many sub-tables for each respective aspect of the restaur
      1. General page (see table reservations, wait times, menu, prices)
 
 ### 3.2 Functional Requirements
-* ID: FR-H1 \
-**Raspberry Pi 4 Hardware** \
-_Description:_ This is the main computing unit for the people detection feature. This project uses the Raspberry Pi 4 model B with 8GB RAM. The 4GB model will also be sufficient. The PiCam is also used as video stream input for the algorithm.\
-_Dependency_: N/A 
-
-* ID: FR-H2 \
-**People Counting Algorithm** \
-_Description:_ Detects as how many people cross a boundary line and how many people exit that boundary to determine the number of people in the restaurant at any given moment. Base python program algorithm courtesy of [saimj7's project repo](https://github.com/saimj7/People-Counting-in-Real-Time). \
-_Dependency_: FR-H1, Python, Python libraries: schedule, numpy, argparse, imutils, dlib, opencv-python, scipy.
-
 * ID: FR-H3 \
 **Customer Wait Time Algorithm** \
 _Description:_ This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant. This will be shared with the database. \
@@ -130,6 +120,16 @@ Dependency:
 
 
 ### 3.3 Non-functional Requirements
+* ID: FR-H1 \
+**Raspberry Pi 4 Hardware** \
+_Description:_ This is the main computing unit for the people detection feature. This project uses the Raspberry Pi 4 model B with 8GB RAM. The 4GB model will also be sufficient. The PiCam is also used as video stream input for the algorithm.\
+_Dependency_: N/A 
+
+* ID: FR-H2 \
+**People Counting Algorithm** \
+_Description:_ Detects as how many people cross a boundary line and how many people exit that boundary to determine the number of people in the restaurant at any given moment. Base python program algorithm courtesy of [saimj7's project repo](https://github.com/saimj7/People-Counting-in-Real-Time). \
+_Dependency_: FR-H1, Python, Python libraries: schedule, numpy, argparse, imutils, dlib, opencv-python, scipy.
+
 + ID: NFR1 Password security (for Manager/Employee) \
 Description: Password that the manager/Employee uses should be a strong password (at least 8 characters,  at least 1 capital letter, at least 1 number, and at least 1 special character.) \
 Rationale: A strong password ensures that no one can get into an employee/manager's respective account. \
