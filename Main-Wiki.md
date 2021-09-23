@@ -131,7 +131,7 @@ _Dependency_: FR-H1, Python, Python libraries: schedule, numpy, argparse, imutil
 
 + ID: NFR1 Password security (for Manager/Employee) \
 Description: Password that the manager/Employee uses should be a strong password (at least 8 characters,  at least 1 capital letter, at least 1 number, and at least 1 special character.) \
-Rationale: A strong password ensures that no one can get into an employee/manager's respective account. \
+Rationale: A strong password ensures that no one can access an employee/manager's respective account. \
 Dependency:
 + ID: NFR2 Real-Time Wait Time Estimates (for customers) \
 Description: The wait time estimate algorithm should update in real time or close to real time. \
