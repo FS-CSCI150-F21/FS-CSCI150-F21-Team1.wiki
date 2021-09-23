@@ -7,12 +7,34 @@ This is a website service that allows interaction between customers and the rest
 ### 1.2 Scope
 The program is designed with three user categories in mind, the customer and employee restaurant manager. The employee and manager level will require login credentials. The customer program will only have limited features relevant to a customer, such as ordering, payment, menu display, as well as an estimated service time. They employee software will have everything the use has, but also access to incoming orders, table reservations, inventory supply, assigned tasks, etc. The manager has access to all features and and privileged ones such as employee wages, table layout editing.
 # 2. Description
+## 2.1 Product Perspective / Components  
+This product is independent and totally self-contained.  Although a Raspberry Pi is used to track people movement, it is considered a part of this system.  
+### 2.1.1 System Interfaces
+Raspberry Pi motion capture that tracks people.  Uses Python post method to communicate with web-server (Node).  
+HTTP web server.  Accesses database to modify and retrieve data.  
+### 2.1.2 User interfaces  
+Website is only user interface, but it is divided into three privilege levels: each with access to successively greater features.
+Customer:
+Home page
+Reservation page  
+Orders/Menu page  
+Login Portal
 
-### 2.1 Components
+Employee:  
+Enhanced Reservation page  
+Enhanced Orders/Menu  
 
-### 2.2 Clients
+Manager/Owner:  
 
-### 2.3 Database
+
+### 2.1.3 Hardware interfaces;  
+Raspberry Pi motion capture.  [Long has most information.  Is video camera separately mentioned?]
+Shared Web Host - www.Heroku.com
+### 2.1.4 Software interfaces  
+### 2.1.5 Communications interfaces;  
+### 2.1.6 Memory;  
+### 2.1.7 Operations;  
+### 2.1.8 Site adaptation requirements  
 
 # 3. Requirements
 
@@ -33,15 +55,18 @@ The program is designed with three user categories in mind, the customer and emp
      1. General page (see table reservations, wait times, menu, prices)
 
 ### 3.2 Functional Requirements
-* ID: FR-H1 Raspberry Pi 4 Hardware \
+* ID: FR-H1 \
+**Raspberry Pi 4 Hardware** \
 _Description:_ This is the main computing unit for the people detection feature. This project uses the Raspberry Pi 4 model B with 8GB RAM. The 4GB model will also be sufficient. The PiCam is also used as video stream input for the algorithm.\
 _Dependency_: N/A 
 
-* ID: FR-H2 People Counting Algorithm \
+* ID: FR-H2 \
+**People Counting Algorithm** \
 _Description:_ Detects as how many people cross a boundary line and how many people exit that boundary to determine the number of people in the restaurant at any given moment. Base python program algorithm courtesy of [saimj7's project repo](https://github.com/saimj7/People-Counting-in-Real-Time). \
 _Dependency_: FR-H1, Python, Python libraries: schedule, numpy, argparse, imutils, dlib, opencv-python, scipy.
 
-* ID: FR-H3 Customer Wait Time Algorithm \
+* ID: FR-H3 \
+**Customer Wait Time Algorithm** \
 _Description:_ This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant. This will be shared with the database. \
 _Dependency_: FR-H2, [database dep]
 
