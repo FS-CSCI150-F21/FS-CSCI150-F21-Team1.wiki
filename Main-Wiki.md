@@ -136,7 +136,7 @@ Rationale: A strong password ensures that no one can get into an employee/manage
 Dependency:
 + ID: NFR2 Real-Time Wait Time Estimates (for customers) \
 Description: The wait time estimate algorithm should update in real time or close to real time. \
-Rationale: Customers would want to know the current waiting time, so having the wait time estimate algorithm should update in real time or as close as possible to ensure the customer gets accurate information. \
+Rationale: Customers want to know the current waiting time, this means that the wait time estimate algorithm should update in real time or as close as possible to ensure the customer gets accurate information. \
 Dependencies: FR-H3
 
 
