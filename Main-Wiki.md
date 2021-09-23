@@ -97,21 +97,21 @@ Dependency: FR1, FR3
 
 + ID: FR9 \
 **Inventory Access (for Manager/Employee)** \
-Description: \
-Rationale: \
-Dependency: 
+Description: Users with manager and employee role can access to inventory information to edit, add, delete inventory items and numbers \
+Rationale: for manager and employee to keep track of the restaurant inventory \
+Dependency: FR1, FR3
 
 + ID: FR10 \
 **Order food (for Manager/Employee/Customer)** \
-Description: \
-Rationale: \
-Dependency: 
+Description: All users are able to make a food order through the application after they logging in to verify their identity; however, as users with customer role, they have to make payment before completing the order process \
+Rationale: main function that provide a functional service for all users to order the food conveniently and productively \
+Dependency: FR1, FR3
 
 + ID: FR11 \
 **Pay/Save Order (for Manager/Employee/Customer)** \
-Description: \
-Rationale: \
-Dependency: 
+Description: All users are able to make payment for an order through the application. After clicking pay, the order information will be saved in the database for supporting other functions of the application \
+Rationale: to finish and save an order \
+Dependency: FR1, FR3
 
 * ID: FR12 \
 **Customer Wait Time** \
