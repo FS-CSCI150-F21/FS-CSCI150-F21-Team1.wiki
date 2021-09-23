@@ -7,33 +7,22 @@ This is a website service that allows interaction between customers and the rest
 ### 1.2 Scope
 The program is designed with three user categories in mind, the customer and employee restaurant manager. The employee and manager level will require login credentials. The customer program will only have limited features relevant to a customer, such as ordering, payment, menu display, as well as an estimated service time. They employee software will have everything the use has, but also access to incoming orders, table reservations, inventory supply, assigned tasks, etc. The manager has access to all features and and privileged ones such as employee wages, table layout editing.
 # 2. Description
-## 2.1 Product Perspective / Components  
-This product is independent and totally self-contained.  Although a Raspberry Pi is used to track people movement, it is considered a part of this system.  
-### 2.1.1 System Interfaces
-Raspberry Pi motion capture that tracks people.  Uses Python post method to communicate with web-server (Node).  
-HTTP web server.  Accesses database to modify and retrieve data.  
-### 2.1.2 User interfaces  
-Website is only user interface, but it is divided into three privilege levels: each with access to successively greater features.
-Customer:
-Home page
-Reservation page  
-Orders/Menu page  
-Login Portal
+### 2.1 Components
+The main components to the project are the client side user interface along with the database for data tracking and manipulation. The client user interface will be broken up into three levels for each type of user accessing it. Each level will have varying levels of access into the database.
 
-Employee:  
-Enhanced Reservation page  
-Enhanced Orders/Menu  
+### 2.2 Client User Interface
 
-Manager/Owner:  
+The manager/admin will have all privileges' and have direct access to the entire database, as well has the information of other users.
+
+The employee level user will have restricted access to database modification but will have information on lower level users, like the customers. 
+
+The basic customer user will have limited access to both the database and information. They will have the ability to view information from the database, like wait time, food options, and reservations. 
 
 
-### 2.1.3 Hardware interfaces;  
-Raspberry Pi 4 with camera module connected to server via wifi.
-### 2.1.4 Software interfaces  
-### 2.1.5 Communications interfaces;  
-### 2.1.6 Memory;  
-### 2.1.7 Operations;  
-### 2.1.8 Site adaptation requirements  
+### 2.3 Database
+The database will contain information on most things restaurant related that will change over time. Managers can view their employee information as well as the current supply of food available. The employees will need a database to view orders, customers, and table status. The customers will need to be able to see tables and their respective wait times. 
+
+The database will have many sub-tables for each respective aspect of the restaurant. Employee information, stock, customers, tables and orders will all be separated to allow for easier and faster manipulation.  
 
 # 3. Requirements
 
@@ -147,7 +136,7 @@ Rationale: A strong password ensures that no one can get into an employee/manage
 Dependency:
 + ID: NFR2 Real-Time Wait Time Estimates (for customers) \
 Description: The wait time estimate algorithm should update in real time or close to real time. \
-Rationale: Customers want to know the current waiting time, this means that the wait time estimate algorithm should update in real time or as close as possible to ensure the customer gets accurate information. \
+Rationale: Customers would want to know the current waiting time, so having the wait time estimate algorithm should update in real time or as close as possible to ensure the customer gets accurate information. \
 Dependencies: FR-H1, FR-H2, FR-H3
 
 
