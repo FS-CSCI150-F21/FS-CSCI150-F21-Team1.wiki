@@ -12,3 +12,21 @@ Separate home pages for each type of user once logged in.
 
 ## Customer 
 - General page (see table reservations, wait times, menu, prices)
+
+
+### 2.1 Components
+The main components to the project are going to be the client side user interface along with the database for data tracking and manipulation. 
+
+### 2.2 Client User Interface
+The client user interface will be broken up into three levels for each type of user accessing it. 
+
+The manager/admin will have all privileges' and have direct access to the entire database, as well has the information of other users.
+
+The employee level user will have restricted access to database modification but will have information on lower level users, like the customers. 
+
+The basic customer user will have limited access to both the database and information. They will have the ability to view information from the database, like wait time, food options, and reservations. 
+
+
+### 2.3 Database
+The database will contain information on most things restaurant related that will change over time. Managers can view their employee information as well as the current supply of food available. The employees will need a database to view orders, customers, and table status. The customers will need to be able to see tables and their respective wait times. 
+
