@@ -48,6 +48,67 @@ _Dependency_: FR-H1, Python, Python libraries: schedule, numpy, argparse, imutil
 _Description:_ This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant. This will be shared with the database. \
 _Dependency_: FR-H2, [database dep]
 
++ ID: FR1 Database
+++ Description:
+++ Rationale:
+++ Dependency:
+
++ ID: FR2 User registration
+++ Description: Users are able to create a new account with a default role as a customer by providing first name, last name, email address, phone, id and password.
+++ Rationale: to create an identification for the user   
+++ Dependency: FR1
+
++ ID: FR3 User Log-in/ Log-out
+++ Description: verify identification for users to get access to the functions their looking for depending on their role, and to access their history input in the application
+++ Rationale: to verify user identification and give data access for the exact owner
+++ Dependency: FR1
+
++ ID: FR4 User (Manager) create/ edit menus
+++ Description: Users with manager role are able to create and edit the restaurant menu by adding food plate and customizing food plate information
+++ Rationale: to create and edit menu/ food served in the restaurant 
+++ Dependency: FR1, FR3
+
++ ID: FR5 User (Manager) manage/edit other users' role (manager/employee/customer)
+++ Description: Users with manager role can decide which role other users should possess. There are three roles in the system: manager, employee and customer. Managers are able to manage, edit and choose the role for every account on the account list
+++ Rationale: to give accurate and functional access for accounts
+++ Dependency: FR1, FR3
+
++ ID: FR6 Employees' information Access (for Manager) - such as name info, schedule, salary, etc
+++ Description:
+++ Rationale:
+++ Dependency:
+
++ ID: FR7 Daily orders'/ tables' information access (for Manager) 
+++ Description:
+++ Rationale:
+++ Dependency:
+
++ ID: FR8 Current Order Access (for Manager/Employee)
+++ Description:
+++ Rationale:
+++ Dependency:
+
++ ID: FR9 Current Order Access (for Manager/Employee)
+++ Description:
+++ Rationale:
+++ Dependency:
+
++ ID: FR10 Inventory Access (for Manager/Employee)
+++ Description:
+++ Rationale:
+++ Dependency:
+
++ ID: FR11 Order food (for Manager/Employee/Customer)
+++ Description:
+++ Rationale:
+++ Dependency:
+
++ ID: FR12 Pay/Save Order (for Manager/Employee/Customer)
+++ Description:
+++ Rationale:
+++ Dependency:
+
+
 ### 3.3 Non-functional Requirements
 
 # 4. Prioritization
