@@ -71,7 +71,11 @@ _Description:_ This builds on the on the people counting algorithm above and inc
 _Dependency_: FR-H2, [database dep]
 
 + ID: FR1 Database \
-Description: \
+Description: Table Relations - Reservations, Orders, and Menu.
+Reservations: times, party size, and name.  
+Orders: total cost and tip, menu items, date & time, party size, if made reservation then reservation data.  
+Menu: pictures, costs, descriptions, item name, popularity (# of times ordered divided by number of item type ordered), type (beverage, appetizer, children's entree, entree, dessert)  
+Supplies: item (food ingredients, receipt paper, dishwasher soap, etc.) quantity in stock
 Rationale: \
 Dependency: 
 
