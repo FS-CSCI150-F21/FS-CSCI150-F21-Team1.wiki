@@ -43,11 +43,6 @@ The database will have many sub-tables for each respective aspect of the restaur
      1. General page (see table reservations, wait times, menu, prices)
 
 ### 3.2 Functional Requirements
-* ID: FR-H3 \
-**Customer Wait Time Algorithm** \
-_Description:_ This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant. This will be shared with the database. \
-_Dependency_: FR-H2, [database dep]
-
 + ID: FR1 \
 **Database** \
 Description: Table Relations - Reservations, Orders, and Menu.
@@ -118,6 +113,10 @@ Description: \
 Rationale: \
 Dependency: 
 
+* ID: FR12 \
+**Customer Wait Time** \
+_Description:_ This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant. Calculations of this estimate will be stored onto the database. \
+_Dependency_: FR-H2, FR1
 
 ### 3.3 Non-functional Requirements
 * ID: FR-H1 \
