@@ -15,10 +15,9 @@ Separate home pages for each type of user once logged in.
 
 
 ### 2.1 Components
-The main components to the project are going to be the client side user interface along with the database for data tracking and manipulation. 
+The main components to the project are the client side user interface along with the database for data tracking and manipulation. The client user interface will be broken up into three levels for each type of user accessing it. Each level will have varying levels of access into the database.
 
 ### 2.2 Client User Interface
-The client user interface will be broken up into three levels for each type of user accessing it. 
 
 The manager/admin will have all privileges' and have direct access to the entire database, as well has the information of other users.
 
@@ -30,3 +29,4 @@ The basic customer user will have limited access to both the database and inform
 ### 2.3 Database
 The database will contain information on most things restaurant related that will change over time. Managers can view their employee information as well as the current supply of food available. The employees will need a database to view orders, customers, and table status. The customers will need to be able to see tables and their respective wait times. 
 
+The database will have many sub-tables for each respective aspect of the restaurant. Employee information, stock, customers, tables and orders will all be separated to allow for easier and faster manipulation.
