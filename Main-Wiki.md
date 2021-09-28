@@ -145,10 +145,10 @@ Dependencies: FR-H3
 
 | Date | Hardware | Back-end | Front-end |
 | ----: | :--------: | :--------: | :---------: |
-| 09/16 |          |          |           |
-| 09/23 |          |          |           |
-| 09/30 |          |          |           |
-| 10/7 |          |          |           |
+| 09/16 |     research suitable opencv applications     |          |           |
+| 09/23 |     get a cv algorithm running on raspberry pi     |          |           |
+| 09/30 |     integrate python with backend database     |          |           |
+| 10/7 |      apply and test backend data integration on raspberry pi    |          |           |
 | 10/14 |          |          |           |
 | 10/21 |          |          |           |
 | 10/28 |          |          |           |
