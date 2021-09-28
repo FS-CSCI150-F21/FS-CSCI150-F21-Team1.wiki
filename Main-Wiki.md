@@ -117,7 +117,7 @@ Dependency: FR1, FR3
 * ID: FR12 \
 **Customer Wait Time** \
 _Description:_ This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant. Calculations of this estimate will be stored onto the database. \
-_Dependency_: FR-H2, FR1
+_Dependency_: NFR2, FR1
 
 ### 3.3 Non-functional Requirements
 * ID: FR-H1 \
@@ -137,7 +137,7 @@ Dependency:
 + ID: NFR2 Real-Time Wait Time Estimates (for customers) \
 Description: The wait time estimate algorithm should update in real time or close to real time. \
 Rationale: Customers expect to know the current waiting time. This means that the wait time estimate algorithm should update in real time, or as close as possible, to ensure the customer gets accurate information. \
-Dependencies: FR-H3
+Dependencies: FR-H2
 
 
 # 4. Prioritization
