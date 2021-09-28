@@ -54,10 +54,10 @@ Rationale: Organize and store data for application to retrieve and modify
 Dependency: 
 
 + ID: FR2 \
-**User registration** \
+**User registration** 
    * Description: Users are able to create a new account with a default role as a customer by providing first name, last name, email address, phone, id and 
-   * password. \
-   * Rationale: to create an identification for the user \ 
+   * password. 
+   * Rationale: to create an identification for the user  
    * Dependency: FR1 
 
 + ID: FR3 \
@@ -116,24 +116,27 @@ Dependency: FR1, FR3
 
 * ID: FR12 \
 **Customer Wait Time** \
-_Description:_ This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant. Calculations of this estimate will be stored onto the database. \
-_Dependency_: FR-H2, FR1
+Description: This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant. Calculations of this estimate will be stored onto the database. \
+Rationale: feature to attract more potential customers. \
+Dependency: FR-H2, FR1
 
 * ID: FR13  
 **Employee Schedule**  
-_Description:_ Shows weekly scheduled hours for all employees as table data.  Can browse history to see previous weeks' schedules.  Can select specific employee to highlight his hours.
-_Dependency_: FR1
+Description: Shows weekly scheduled hours for all employees as table data.  Can browse history to see previous weeks' schedules.  Can select specific employee to highlight his hours. \
+Dependency: FR1
 
 ### 3.3 Non-functional Requirements
 * ID: FR-H1 \
 **Raspberry Pi 4 Hardware** \
-_Description:_ This is the main computing unit for the people detection feature. This project uses the Raspberry Pi 4 model B with 8GB RAM. The 4GB model will also be sufficient. The PiCam is also used as video stream input for the algorithm.\
-_Dependency_: N/A 
+Description: This is the main computing unit for the people detection feature. This project uses the Raspberry Pi 4 model B with 8GB RAM. The 4GB model will also be sufficient. The PiCam is also used as video stream input for the algorithm.\
+Rationale: reference hardware for manager setup. \
+Dependency: N/A 
 
 * ID: FR-H2 \
 **People Counting Algorithm** \
-_Description:_ Detects as how many people cross a boundary line and how many people exit that boundary to determine the number of people in the restaurant at any given moment. Base python program algorithm courtesy of [saimj7's project repo](https://github.com/saimj7/People-Counting-in-Real-Time). \
-_Dependency_: FR-H1, Python, Python libraries: schedule, numpy, argparse, imutils, dlib, opencv-python, scipy.
+Description: Detects as how many people cross a boundary line and how many people exit that boundary to determine the number of people in the restaurant at any given moment. Base python program algorithm courtesy of [saimj7's project repo](https://github.com/saimj7/People-Counting-in-Real-Time). \
+Rationale: modifying a pretrained model is much more faster and efficient than building one from scratch. \
+Dependency: FR-H1, Python, Python libraries: schedule, numpy, argparse, imutils, dlib, opencv-python, scipy.
 
 + ID: NFR1 Password security (for Manager/Employee) \
 Description: Password that the manager/Employee uses should be a strong password (at least 8 characters,  at least 1 capital letter, at least 1 number, and at least 1 special character.) \
@@ -160,7 +163,7 @@ Dependencies: FR-H3
 | 11/4              |Create employee management methods                     |Create VUE components that are used by all levels|
 | 11/11             |Add account system for customers                       |Create distinct VUE components for customers|
 | 11/18             |Add manager and employee functionality                 |Create distinct VUE components for manager/employee level|
-| 11/15 *(Thanks giving)*|-|-
+| 11/15 *(Thanksgiving)*|-|-
 | 11/30|Deploy to heroku|Finalize theming and CSS
 | 12/2 Presentation |-|-
 | 12/7 Presentation |-|-
