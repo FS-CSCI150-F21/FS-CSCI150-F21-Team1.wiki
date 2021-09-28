@@ -149,12 +149,12 @@ Dependencies: FR-H3
 | 09/23 |     get a cv algorithm running on raspberry pi     |          |           |
 | 09/30 |     integrate python with backend database     |          |           |
 | 10/7 |      apply and test backend data integration on raspberry pi    |          |           |
-| 10/14 |          |          |           |
-| 10/21 |          |          |           |
-| 10/28 |          |          |           |
-| 11/4 |          |          |           |
-| 11/11 |          |          |           |
-| 11/18 |          |          |           |
+| 10/14 |     hardware performance stress testing for cv algorithm and database updates     |          |           |
+| 10/21 |     N/A (feature complete)     |          |           |
+| 10/28 |     N/A     |          |           |
+| 11/4 |      N/A    |          |           |
+| 11/11 |     N/A     |          |           |
+| 11/18 |     N/A     |          |           |
 | 11/15 |           *(Thanks giving)* |-|-
 | 11/30 |               Review and presentation preparation |-|-
 | 12/2 | Presentation |-|-
