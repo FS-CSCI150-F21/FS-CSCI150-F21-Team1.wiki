@@ -27,19 +27,13 @@ The database will have many sub-tables for each respective aspect of the restaur
 # 3. Requirements
 
 ### 3.1 UI Requirements
-- # Separate Portals
-     ***Home page will lead to three login pages for each user, Manager/Employee/Customer.***
-
-     ***Separate home pages for each type of user once logged in.***
-
-     ## Manager 
+- Separate Portals - Once logged in, users will be taken to appropriate portal based on privilege level:
+   * Manager 
      1. Admin page (employee information, information on expenses, inventory)
      2. Management page (change layout of tables, remove items from menu)
-
-     ## Employee
+   * Employee 
      1. Restaurant page (see orders, table reservations, seating layout, customer information)
-
-     ## Customer 
+   * Customer  
      1. General page (see table reservations, wait times, menu, prices)
 
 ### 3.2 Functional Requirements
