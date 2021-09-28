@@ -90,7 +90,7 @@ The database will have many sub-tables for each respective aspect of the restaur
         * Rationale: main page for admin to choose and access the employee functionalities
 
      + ID: UIR11 \
-     ** Current Order/ Table Information** 
+     **Current Order/ Table Information** 
         * Description: displaying current order and table information such as the ordered food, time ordered is placed, the number of people (if it is a 
           table), and the arrival time of the table
         * Rationale: for employee to keep track current order and table information
@@ -127,7 +127,7 @@ The database will have many sub-tables for each respective aspect of the restaur
 
 ### 3.2 Functional Requirements
 + ID: FR1 \
-**Database** 
+**Database**
    * Description: See each table's description below  
    * Reservations: reservation # (key), time, party size, table #, party name, user id (could be same as party name if self made, would be employee's id otherwise)   
    * Orders: order # (key), date (key), total cost, tip, time ticket opened, time ticket closed, party size, reservation # (FK to Reservations, null if walk-in), dine-in or to-go, server id, table #   
