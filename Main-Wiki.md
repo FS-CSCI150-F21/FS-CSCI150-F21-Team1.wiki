@@ -39,7 +39,7 @@ The database will have many sub-tables for each respective aspect of the restaur
 ### 3.2 Functional Requirements
 + ID: FR1 \
 **Database** 
-Description: See each table's description below  
+   * Description: See each table's description below  
    * Reservations: reservation # (key), time, party size, table #, party name, user id (could be same as party name if self made, would be employee's id otherwise)   
    * Orders: order # (key), date (key), total cost, tip, time ticket opened, time ticket closed, party size, reservation # (FK to Reservations, null if walk-in), dine-in or to-go, server id, table #   
    * Kitchen: date (key), item # (key), item name, Order # (FK to Orders), time ordered, time prepared (cooked, prepared, mixed), time served, status (ordered, prepared, served)   
@@ -50,8 +50,8 @@ Description: See each table's description below
    * Labor Schedule: employee id (key, FK to Employees), date (key), time period (1-6 prep, 6pm-11pm dinner, otherwise "custom"), role/position (cook, waiter, host, busser, dishwasher, manager)   
    * Shift Hours: employee id (key, FK to Employees), date (key), time-in (key), time-out    
    * Pay-Check Hours: employee id (key, FK to Employees), two week period (key, denoted by Sunday date), hours accrued, wages, taxes taken  
-Rationale: Organize and store data for application to retrieve and modify  
-Dependency: 
+   * Rationale: Organize and store data for application to retrieve and modify  
+   * Dependency: 
 
 + ID: FR2 \
 **User registration** 
@@ -67,7 +67,7 @@ Dependency:
 
 + ID: FR4 \
 **User (Manager) create/ edit menus** 
-   * Description: Users with manager role are able to create and edit the restaurant menu by adding food plate and customizing food plate information \
+   * Description: Users with manager role are able to create and edit the restaurant menu by adding food plate and customizing food plate information
    * Rationale: to create and edit menu/ food served in the restaurant  
    * Dependency: FR1, FR3 
 
@@ -137,12 +137,14 @@ Dependency:
    * Rationale: modifying a pretrained model is much more faster and efficient than building one from scratch. 
    * Dependency: FR-H1, Python, Python libraries: schedule, numpy, argparse, imutils, dlib, opencv-python, scipy.
 
-+ ID: NFR1 Password security (for Manager/Employee) 
++ ID: NFR1 \
+** Password security (for Manager/Employee) **
    * Description: Password that the manager/Employee uses should be a strong password (at least 8 characters,  at least 1 capital letter, at least 1 number, and at least 1 special character.) 
    * Rationale: A strong password ensures that no one can access an employee/manager's respective account. 
    * Dependency:
 
-+ ID: NFR2 Real-Time Wait Time Estimates (for customers) 
++ ID: NFR2 \
+** Real-Time Wait Time Estimates (for customers) **
    * Description: The wait time estimate algorithm should update in real time or close to real time. 
    * Rationale: Customers expect to know the current waiting time. This means that the wait time estimate algorithm should update in real time, or as close as possible, to ensure the customer gets accurate information. 
    * Dependencies: FR-H3
