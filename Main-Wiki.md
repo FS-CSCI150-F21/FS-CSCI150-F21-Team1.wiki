@@ -90,7 +90,7 @@ Dependency:
    * Dependency: FR1, FR3 
 
 + ID: FR8 \
-**Current Orders Access (for Manager/Employee)** \
+**Current Orders Access (for Manager/Employee)** 
    * Description: Users with manager and employee role can create a new order/table, access to current available table information such as number of customers and its orders, or to-go information such as food ordered, customer waiting time, to edit, add or delete the information 
    * Rationale: main function for manger and employee role users, which is to manage customers' order information
    * Dependency: FR1, FR3
@@ -142,7 +142,7 @@ Dependency:
    * Rationale: A strong password ensures that no one can access an employee/manager's respective account. 
    * Dependency:
 
-+ ID: NFR2 Real-Time Wait Time Estimates (for customers) \
++ ID: NFR2 Real-Time Wait Time Estimates (for customers) 
    * Description: The wait time estimate algorithm should update in real time or close to real time. 
    * Rationale: Customers expect to know the current waiting time. This means that the wait time estimate algorithm should update in real time, or as close as possible, to ensure the customer gets accurate information. 
    * Dependencies: FR-H3
