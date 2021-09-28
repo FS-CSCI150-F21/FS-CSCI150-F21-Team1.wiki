@@ -145,7 +145,7 @@ Dependencies: FR-H3
 
 | Date | Hardware | Back-end | Front-end |
 | ----: | :--------: | :--------: | :---------: |
-| 09/16 |     research suitable opencv applications     |          |           |
+| 09/16 |     research suitable opencv algorithms for wait time feature     |          |           |
 | 09/23 |     get a cv algorithm running on raspberry pi     |          |           |
 | 09/30 |     integrate python with backend database     |          |           |
 | 10/7 |      apply and test backend data integration on raspberry pi    |          |           |
