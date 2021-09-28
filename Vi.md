@@ -15,20 +15,99 @@
    * Rationale: home page where the application starts with
    * Dependency: 
 
-  ## Separate Portals
-     ***Home page will lead to three login pages for each user, Manager/Employee/Customer.***
++ ID: UIR2 \
+**Log-in page** \
+   * Description: a page where users can input their username and password for being identified. The users are required to provide a registered account to log in. If the input account exists, the users will then be sent to the main page. If not, there will be alerts for wrong access.  
+   * Rationale: for identification by username and password
 
-     ***Separate home pages for each type of user once logged in.***
++ ID: UIR3 \
+**Register page** \
+   * Description: a page where users are asked to fill out a form of first name, last name, username, password, email and phone number to create an account/ their identity to log in to the page
+   * Rationale: for creating identification by first name, last name, username, password, email and phone number
+
+  ## Separate Portals
+     ***Log in page will lead to three main pages depending on each user's role, Manager/Employee/Customer.***
+
+     ***Separate main pages for each type of user once logged in.***
 
      ### Manager 
-     1. Admin page (employee information, information on expenses, inventory)
-     2. Management page (change layout of tables, remove items from menu)
+     + ID: UIR4 \
+     **Admin page** \
+        * Description: displaying options to head to other functional pages such as employee information, customer information, inventory information, 
+          table/order information, menu, restaurant layout, making a to-go order, making a dine-in order
+        * Rationale: main page for admin to choose and access the manager functionalities
+
+     + ID: UIR5 \
+     **Employee Information** \
+        * Description: displaying employee information such as name, email address, phone number, log in and log out schedules, handling orders
+        * Rationale: for manager to keep track employee information
+
+     + ID: UIR6 \
+     **Customer Information** \
+        * Description: displaying employee information such as name, email address, phone number, orders
+        * Rationale: for manager to keep track customer information
+     
+     + ID: UIR7 \
+     **Order/ Table Information** \
+        * Description: displaying order and table information such as the ordered food, time ordered is placed, the number of people (if it is a table), 
+          and the arrival time and finished time of the table
+        * Rationale: for manager to keep track order and table information
+
+     + ID: UIR8 \
+     **Menu Editor** \
+        * Description: displaying menu and giving manager users options to edit it such as removing, adding and customizing food/ drink information.
+        * Rationale: for manager to edit the menu
+
+     + ID: UIR9 \
+     **Restaurant Layout Editor** \
+        * Description: displaying the restaurant's layout and giving manager users options to edit it. The restaurant will appear as a square or 
+          rectangle with grids. Manager users are able to choose a grid to place a table, remove a table or customize table information such as maximum 
+          number of people the table can have
+        * Rationale: for manager to edit the restaurant layout
 
      ### Employee
-     1. Restaurant page (see orders, table reservations, seating layout, customer information)
+     + ID: UIR10 \
+     **Employee page** \
+        * Description: displaying options to head to other functional pages such as current order/ table information, inventory, make a to-go order, 
+        restaurant seating layout, make a dine-in order
+        * Rationale: main page for admin to choose and access the employee functionalities
+
+     + ID: UIR11 \
+     ** Current Order/ Table Information** \
+        * Description: displaying current order and table information such as the ordered food, time ordered is placed, the number of people (if it is a 
+          table), and the arrival time of the table
+        * Rationale: for employee to keep track current order and table information
+
+     + ID: UIR12 \
+     **Restaurant Layout** \
+        * Description: displaying the restaurant's layout and letting employee to choose a table for inputting new table information or making food/drink 
+          order
+        * Rationale: for employee to oversee the restaurant table layout, available/ unavailable seats, so through that he/she can have further action 
+          such as choosing a table for inputting new table information or making food/drink order
+
+     ### Manager, Employee
+     + ID: UIR13 \
+     **Make Dine-in Order** \
+        * Description: displaying menu and giving options for manager and employee to add and remove food/drink order for tables (dine-in)
+        * Rationale: for manager and employee to make dine-in food/drink order
+
+     + ID: UIR14 \
+     **Inventory** \
+        * Description: displaying updated restaurant inventory
+        * Rationale: for manage and employee to keep track the inventory
 
      ### Customer 
-     1. General page (see table reservations, wait times, menu, prices)
+     + ID: UIR15 \
+     **Customer page** \
+        * Description: displaying waiting time for dine-in and for to-go order, and also an option to make a to-go order through the application
+        * Rationale: main page for customer to see the restaurant waiting time and make order online
+
+     ### Manager, Employee, Customer 
+     + ID: UIR16 \
+     **Menu/ Make To-go Order** \
+        * Description: displaying menu (food, prices) and giving options for manager and employee to add and remove food/drink order for to-go
+        * Rationale: for manager, employee and customer to make to-go food/drink order
+
 
 ### 3.2 Functional Requirements
 + ID: FR1 \
