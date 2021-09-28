@@ -27,118 +27,35 @@ The database will have many sub-tables for each respective aspect of the restaur
 # 3. Requirements
 
 ### 3.1 UI Requirements
-+ ID: UIR1 \
-**Home page/ Welcome page** \
-   * Description: a welcome page for greeting users to the application, displaying some overview or quote about the application and providing options for users to logging in if he/she already has the account or registering a new account if they are new to the application. 
-   * Rationale: home page where the application starts with
-   * Dependency: 
+- # Separate Portals
+     ***Home page will lead to three login pages for each user, Manager/Employee/Customer.***
 
-+ ID: UIR2 \
-**Log-in page** \
-   * Description: a page where users can input their username and password for being identified. The users are required to provide a registered account to log in. If the input account exists, the users will then be sent to the main page. If not, there will be alerts for wrong access.  
-   * Rationale: for identification by username and password
+     ***Separate home pages for each type of user once logged in.***
 
-+ ID: UIR3 \
-**Register page** \
-   * Description: a page where users are asked to fill out a form of first name, last name, username, password, email and phone number to create an account/ their identity to log in to the page
-   * Rationale: for creating identification by first name, last name, username, password, email and phone number
+     ## Manager 
+     1. Admin page (employee information, information on expenses, inventory)
+     2. Management page (change layout of tables, remove items from menu)
 
-  ## Separate Portals
-     ***Log in page will lead to three main pages depending on each user's role, Manager/Employee/Customer.***
+     ## Employee
+     1. Restaurant page (see orders, table reservations, seating layout, customer information)
 
-     ***Separate main pages for each type of user once logged in.***
-
-     ### Manager 
-     + ID: UIR4 \
-     **Admin page** \
-        * Description: displaying options to head to other functional pages such as employee information, customer information, inventory information, 
-          table/order information, menu, restaurant layout, making a to-go order, making a dine-in order
-        * Rationale: main page for admin to choose and access the manager functionalities
-
-     + ID: UIR5 \
-     **Employee Information** \
-        * Description: displaying employee information such as name, email address, phone number, log in and log out schedules, handling orders
-        * Rationale: for manager to keep track employee information
-
-     + ID: UIR6 \
-     **Customer Information** \
-        * Description: displaying employee information such as name, email address, phone number, orders
-        * Rationale: for manager to keep track customer information
-     
-     + ID: UIR7 \
-     **Order/ Table Information** \
-        * Description: displaying order and table information such as the ordered food, time ordered is placed, the number of people (if it is a table), 
-          and the arrival time and finished time of the table
-        * Rationale: for manager to keep track order and table information
-
-     + ID: UIR8 \
-     **Menu Editor** \
-        * Description: displaying menu and giving manager users options to edit it such as removing, adding and customizing food/ drink information.
-        * Rationale: for manager to edit the menu
-
-     + ID: UIR9 \
-     **Restaurant Layout Editor** \
-        * Description: displaying the restaurant's layout and giving manager users options to edit it. The restaurant will appear as a square or 
-          rectangle with grids. Manager users are able to choose a grid to place a table, remove a table or customize table information such as maximum 
-          number of people the table can have
-        * Rationale: for manager to edit the restaurant layout
-
-     ### Employee
-     + ID: UIR10 \
-     **Employee page** \
-        * Description: displaying options to head to other functional pages such as current order/ table information, inventory, make a to-go order, 
-        restaurant seating layout, make a dine-in order
-        * Rationale: main page for admin to choose and access the employee functionalities
-
-     + ID: UIR11 \
-     ** Current Order/ Table Information** \
-        * Description: displaying current order and table information such as the ordered food, time ordered is placed, the number of people (if it is a 
-          table), and the arrival time of the table
-        * Rationale: for employee to keep track current order and table information
-
-     + ID: UIR12 \
-     **Restaurant Layout** \
-        * Description: displaying the restaurant's layout and letting employee to choose a table for inputting new table information or making food/drink 
-          order
-        * Rationale: for employee to oversee the restaurant table layout, available/ unavailable seats, so through that he/she can have further action 
-          such as choosing a table for inputting new table information or making food/drink order
-
-     ### Manager, Employee
-     + ID: UIR13 \
-     **Make Dine-in Order** \
-        * Description: displaying menu and giving options for manager and employee to add and remove food/drink order for tables (dine-in)
-        * Rationale: for manager and employee to make dine-in food/drink order
-
-     + ID: UIR14 \
-     **Inventory** \
-        * Description: displaying updated restaurant inventory
-        * Rationale: for manage and employee to keep track the inventory
-
-     ### Customer 
-     + ID: UIR15 \
-     **Customer page** \
-        * Description: displaying waiting time for dine-in and for to-go order, and also an option to make a to-go order through the application
-        * Rationale: main page for customer to see the restaurant waiting time and make order online
-
-     ### Manager, Employee, Customer 
-     + ID: UIR16 \
-     **Menu/ Make To-go Order** \
-        * Description: displaying menu (food, prices) and giving options for manager and employee to add and remove food/drink order for to-go
-        * Rationale: for manager, employee and customer to make to-go food/drink order
-
+     ## Customer 
+     1. General page (see table reservations, wait times, menu, prices)
 
 ### 3.2 Functional Requirements
 + ID: FR1 \
 **Database** \
 Description: See each table's description below  
-Reservations: reservation number (key), time, party size, table #, party name, user id (could be same as party name if self made, would be employee's id otherwise)   
-Orders: order # (key with date), date (key with order#), total cost, tip, time ticket opened, time ticket closed, party size, reservation number (foreign key to reservation table, null if walk-in), dine-in or to-go, server id, table #   
-Kitchen: date (key with item#), item # (key with date), time ordered, time completed, time served, item name, Order # (foreign key to Orders)  
-Menu: item name (key), item #, picture name, price, descriptions, times ever ordered (used to calculate popularity: # of times ordered divided by number of item type), item type (beverage, appetizer, children's entree, entree, dessert)  
-Supplies: item name (key) (food ingredients, receipt paper, dishwasher soap, etc.), item category, quantity in stock, last shipment received date  
-Employees: user id (key), name, address, phone number, social security number, hourly wage / salary, start date, end date (null if still employed), role/position (cook, waiter, host, busser, dishwasher, manager)   
-Labor Schedule: employee name (key), date (key), time period (1-6 prep, 6pm-11pm dinner, otherwise "custom"), role/position (cook, waiter, host, busser, dishwasher, manager)   
-Users: id (key), password, privilege level, first name, last name, email address, phone   
+   * Reservations: reservation # (key), time, party size, table #, party name, user id (could be same as party name if self made, would be employee's id otherwise)   
+   * Orders: order # (key), date (key), total cost, tip, time ticket opened, time ticket closed, party size, reservation # (FK to Reservations, null if walk-in), dine-in or to-go, server id, table #   
+   * Kitchen: date (key), item # (key), item name, Order # (FK to Orders), time ordered, time prepared (cooked, prepared, mixed), time served, status (ordered, prepared, served)   
+   * Menu: item name (key), item #, picture name, price, descriptions, times ever ordered (used to calculate popularity: # of times ordered divided by number of item type), item type (beverage, appetizer, children's entree, entree, dessert)  
+   * Supplies: item name (key) (food ingredients, receipt paper, dishwasher soap, etc.), item category, quantity in stock, last shipment received date  
+   * Users: id (key), password, privilege level, first name, last name, email address, phone #   
+   * Employees: id (key, FK to Users), social security number, hourly wage / salary, start date, end date (null if still employed), primary role/position (cook, waiter, host, busser, dishwasher, manager)   
+   * Labor Schedule: employee id (key, FK to Employees), date (key), time period (1-6 prep, 6pm-11pm dinner, otherwise "custom"), role/position (cook, waiter, host, busser, dishwasher, manager)   
+   * Shift Hours: employee id (key, FK to Employees), date (key), time-in (key), time-out    
+   * Pay-Check Hours: employee id (key, FK to Employees), two week period (key, denoted by Sunday date), hours accrued, wages, taxes taken  
 Rationale: Organize and store data for application to retrieve and modify  
 Dependency: 
 
@@ -206,7 +123,7 @@ Dependency: FR1, FR3
 * ID: FR12 \
 **Customer Wait Time** \
 _Description:_ This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant. Calculations of this estimate will be stored onto the database. \
-_Dependency_: NFR2, FR1
+_Dependency_: FR-H2, FR1
 
 * ID: FR13  
 **Employee Schedule**  
@@ -229,9 +146,9 @@ Description: Password that the manager/Employee uses should be a strong password
 Rationale: A strong password ensures that no one can access an employee/manager's respective account. \
 Dependency:
 + ID: NFR2 Real-Time Wait Time Estimates (for customers) \
-Description: The wait time estimate algorithm should update in real time or close to real time. Takes into account the how many people are in line and possibly what currently pending orders are. \
+Description: The wait time estimate algorithm should update in real time or close to real time. \
 Rationale: Customers expect to know the current waiting time. This means that the wait time estimate algorithm should update in real time, or as close as possible, to ensure the customer gets accurate information. \
-Dependencies: FR-H2, FR8
+Dependencies: FR-H3
 
 
 # 4. Prioritization
