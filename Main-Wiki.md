@@ -45,12 +45,16 @@ The database will have many sub-tables for each respective aspect of the restaur
 ### 3.2 Functional Requirements
 + ID: FR1 \
 **Database** \
-Description: Table Relations - Reservations, Orders, and Menu.
-Reservations: times, party size, and name.  
-Orders: total cost and tip, menu items, date & time, party size, if made reservation then reservation data.  
-Menu: pictures, costs, descriptions, item name, popularity (# of times ordered divided by number of item type ordered), type (beverage, appetizer, children's entree, entree, dessert)  
-Supplies: item (food ingredients, receipt paper, dishwasher soap, etc.) quantity in stock
-Rationale: \
+Description: See each table's description below  
+Reservations: reservation number (key), time, party size, table #, party name, user id (could be same as party name if self made, would be employee's id otherwise)   
+Orders: order # (key with date), date (key with order#), total cost, tip, time ticket opened, time ticket closed, party size, reservation number (foreign key to reservation table, null if walk-in), dine-in or to-go, server id, table #   
+Kitchen: date (key with item#), item # (key with date), time ordered, time completed, time served, item name, Order # (foreign key to Orders)  
+Menu: item name (key), item #, picture name, price, descriptions, times ever ordered (used to calculate popularity: # of times ordered divided by number of item type), item type (beverage, appetizer, children's entree, entree, dessert)  
+Supplies: item name (key) (food ingredients, receipt paper, dishwasher soap, etc.), item category, quantity in stock, last shipment received date  
+Employees: user id (key), name, address, phone number, social security number, hourly wage / salary, start date, end date (null if still employed), role/position (cook, waiter, host, busser, dishwasher, manager)   
+Labor Schedule: employee name (key), date (key), time period (1-6 prep, 6pm-11pm dinner, otherwise "custom"), role/position (cook, waiter, host, busser, dishwasher, manager)   
+Users: id (key), password, privilege level, first name, last name, email address, phone   
+Rationale: Organize and store data for application to retrieve and modify  
 Dependency: 
 
 + ID: FR2 \
@@ -117,7 +121,12 @@ Dependency: FR1, FR3
 * ID: FR12 \
 **Customer Wait Time** \
 _Description:_ This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant. Calculations of this estimate will be stored onto the database. \
-_Dependency_: NFR2, FR1
+_Dependency_: FR-H2, FR1
+
+* ID: FR13  
+**Employee Schedule**  
+_Description:_ Shows weekly scheduled hours for all employees as table data.  Can browse history to see previous weeks' schedules.  Can select specific employee to highlight his hours.
+_Dependency_: FR1
 
 ### 3.3 Non-functional Requirements
 * ID: FR-H1 \
@@ -137,7 +146,7 @@ Dependency:
 + ID: NFR2 Real-Time Wait Time Estimates (for customers) \
 Description: The wait time estimate algorithm should update in real time or close to real time. \
 Rationale: Customers expect to know the current waiting time. This means that the wait time estimate algorithm should update in real time, or as close as possible, to ensure the customer gets accurate information. \
-Dependencies: FR-H2
+Dependencies: FR-H3
 
 
 # 4. Prioritization
@@ -145,16 +154,16 @@ Dependencies: FR-H2
 
 | Date | Hardware | Back-end | Front-end |
 | ----: | :--------: | :--------: | :---------: |
-| 09/16 |     research suitable opencv algorithms for wait time feature     |          |           |
-| 09/23 |     implement cv algorithm running on raspberry pi hardware     |          |           |
-| 09/30 |     integrate python with database backend     |          |           |
-| 10/7 |      apply and test backend data integration on hardware    |          |           |
-| 10/14 |     hardware performance stress testing for cv algorithm and database updates     |          |           |
-| 10/21 |     N/A (feature complete)     |          |           |
-| 10/28 |     N/A     |          |           |
-| 11/4 |      N/A    |          |           |
-| 11/11 |     N/A     |          |           |
-| 11/18 |     N/A     |          |           |
+| 09/16 |          |          |           |
+| 09/23 |          |          |           |
+| 09/30 |          |          |           |
+| 10/7 |          |          |           |
+| 10/14 |          |          |           |
+| 10/21 |          |          |           |
+| 10/28 |          |          |           |
+| 11/4 |          |          |           |
+| 11/11 |          |          |           |
+| 11/18 |          |          |           |
 | 11/15 |           *(Thanks giving)* |-|-
 | 11/30 |               Review and presentation preparation |-|-
 | 12/2 | Presentation |-|-
