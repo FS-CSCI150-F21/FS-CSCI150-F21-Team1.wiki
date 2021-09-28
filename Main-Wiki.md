@@ -148,22 +148,22 @@ Dependencies: FR-H3
 # 4. Prioritization
 <div align="center">
 
-| Date | Hardware | Back-end | Front-end |
-| ----: | :--------: | :--------: | :---------: |
-| 09/16 |            |Create prototype back end with node/postgreSQL         |Create test VUE page that communicates with backend|
-| 09/23 |            |Create heroku account and setup database               |Fetch data from heroku to display on front end|
-| 09/30 |            |Outline database structure                             |Outline theming and CSS|
-| 10/7 |             |Finalize database structure                            |Outline VUE component tree|
-| 10/14 |            |Outline backend API                                    |Finalize VUE component tree|
-| 10/21 |            |Create backend API in node starting with database      |Create home pages for each user type|
-| 10/28 |            |Create distinct accounts with varied privileges        |Create pages to view database information|
-| 11/4 |             |Create employee management methods                     |Create VUE components that are used by all levels|
-| 11/11 |            |Add account system for customers                       |Create distinct VUE components for customers|
-| 11/18 |            |Add manager and employee functionality                 |Create distinct VUE components for manager/employee level|
-| 11/15 |           *(Thanks giving)* ||
-| 11/30 |             Review and presentation preparation                  |Deploy to heroku|Finalize theming and CSS
-| 12/2 | Presentation |-|-
-| 12/7 | Presentation |-|-
+| Date | Back-end | Front-end |
+| ----: | :--------: | :---------: |
+| 09/16             |Create prototype back end with node/postgreSQL         |Create test VUE page that communicates with backend|
+| 09/23            |Create heroku account and setup database               |Fetch data from heroku to display on front end|
+| 09/30           |Outline database structure                             |Outline theming and CSS|
+| 10/7              |Finalize database structure                            |Outline VUE component tree|
+| 10/14             |Outline backend API                                    |Finalize VUE component tree|
+| 10/21             |Create backend API in node starting with database      |Create home pages for each user type|
+| 10/28             |Create distinct accounts with varied privileges        |Create pages to view database information|
+| 11/4              |Create employee management methods                     |Create VUE components that are used by all levels|
+| 11/11             |Add account system for customers                       |Create distinct VUE components for customers|
+| 11/18             |Add manager and employee functionality                 |Create distinct VUE components for manager/employee level|
+| 11/15 *(Thanks giving)*|-|-
+| 11/30|Deploy to heroku|Finalize theming and CSS
+| 12/2 Presentation |-|-
+| 12/7 Presentation |-|-
 </div>
 
 # 5. Diagrams
