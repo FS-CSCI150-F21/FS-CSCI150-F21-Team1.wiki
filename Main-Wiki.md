@@ -121,7 +121,7 @@ Dependency: FR1, FR3
 * ID: FR12 \
 **Customer Wait Time** \
 _Description:_ This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant. Calculations of this estimate will be stored onto the database. \
-_Dependency_: FR-H2, FR1
+_Dependency_: NFR2, FR1
 
 * ID: FR13  
 **Employee Schedule**  
@@ -144,9 +144,9 @@ Description: Password that the manager/Employee uses should be a strong password
 Rationale: A strong password ensures that no one can access an employee/manager's respective account. \
 Dependency:
 + ID: NFR2 Real-Time Wait Time Estimates (for customers) \
-Description: The wait time estimate algorithm should update in real time or close to real time. \
+Description: The wait time estimate algorithm should update in real time or close to real time. Takes into account the how many people are in line and possibly what currently pending orders are. \
 Rationale: Customers expect to know the current waiting time. This means that the wait time estimate algorithm should update in real time, or as close as possible, to ensure the customer gets accurate information. \
-Dependencies: FR-H3
+Dependencies: FR-H2, FR8
 
 
 # 4. Prioritization
