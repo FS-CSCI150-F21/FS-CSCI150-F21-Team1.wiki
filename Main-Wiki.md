@@ -138,13 +138,13 @@ The database will have many sub-tables for each respective aspect of the restaur
    * Dependency: FR-H1, Python, Python libraries: schedule, numpy, argparse, imutils, dlib, opencv-python, scipy.
 
 + ID: NFR1 \
-** Password security (for Manager/Employee) **
+**Password security (for Manager/Employee)**
    * Description: Password that the manager/Employee uses should be a strong password (at least 8 characters,  at least 1 capital letter, at least 1 number, and at least 1 special character.) 
    * Rationale: A strong password ensures that no one can access an employee/manager's respective account. 
    * Dependency:
 
 + ID: NFR2 \
-** Real-Time Wait Time Estimates (for customers) **
+**Real-Time Wait Time Estimates (for customers)**
    * Description: The wait time estimate algorithm should update in real time or close to real time. 
    * Rationale: Customers expect to know the current waiting time. This means that the wait time estimate algorithm should update in real time, or as close as possible, to ensure the customer gets accurate information. 
    * Dependencies: FR-H3
