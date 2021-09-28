@@ -12,7 +12,7 @@ The main components to the project are the client side user interface along with
 
 ### 2.2 Client User Interface
 
-The manager/admin will have all privileges' and have direct access to the entire database, as well has the information of other users.
+The manager/admin will have all privileges and have direct access to the entire database, as well has the information of other users.
 
 The employee level user will have restricted access to database modification but will have information on lower level users, like the customers. 
 
