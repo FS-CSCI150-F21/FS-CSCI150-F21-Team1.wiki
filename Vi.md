@@ -111,7 +111,7 @@
 
 ### 3.2 Functional Requirements
 + ID: FR1 \
-**Database** 
+**Database** \
    * Description: Table Relations - Reservations, Orders, and Menu.
 Reservations: times, party size, and name.  
 Orders: total cost and tip, menu items, date & time, party size, if made reservation then reservation data.  
