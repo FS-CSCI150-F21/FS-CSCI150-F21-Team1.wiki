@@ -9,76 +9,123 @@
 # 3. Requirements
 
 ### 3.1 UI Requirements
-### 3.2 Functional Requirements
++ ID: UIR1 \
+**Home page/ Welcome page** \
+   * Description: a welcome page for greeting users to the application, displaying some overview or quote about the application and providing options for users to logging in if he/she already has the account or registering a new account if they are new to the application. 
+   * Rationale: home page where the application starts with
+   * Dependency: 
 
+  ## Separate Portals
+     ***Home page will lead to three login pages for each user, Manager/Employee/Customer.***
+
+     ***Separate home pages for each type of user once logged in.***
+
+     ### Manager 
+     1. Admin page (employee information, information on expenses, inventory)
+     2. Management page (change layout of tables, remove items from menu)
+
+     ### Employee
+     1. Restaurant page (see orders, table reservations, seating layout, customer information)
+
+     ### Customer 
+     1. General page (see table reservations, wait times, menu, prices)
+
+### 3.2 Functional Requirements
 + ID: FR1 \
-**Database** \
-Description: \
-Rationale: \
-Dependency: 
+**Database** 
+   * Description: Table Relations - Reservations, Orders, and Menu.
+Reservations: times, party size, and name.  
+Orders: total cost and tip, menu items, date & time, party size, if made reservation then reservation data.  
+Menu: pictures, costs, descriptions, item name, popularity (# of times ordered divided by number of item type ordered), type (beverage, appetizer, children's entree, entree, dessert)  
+Supplies: item (food ingredients, receipt paper, dishwasher soap, etc.) quantity in stock
+   * Rationale: 
+   * Dependency: 
 
 + ID: FR2 \
-**User registration** \
-Description: Users are able to create a new account with a default role as a customer by providing first name, last name, email address, phone, id and password. \
-Rationale: to create an identification for the user \ 
-Dependency: FR1 
+**User registration** 
+   * Description: Users are able to create a new account with a default role as a customer by providing first name, last name, email address, phone, id and password. 
+   * Rationale: to create an identification for the user 
+   * Dependency: FR1 
 
 + ID: FR3 \
-**User Log-in/ Log-out** \
-Description: verify identification for users to get access to the functions their looking for depending on their role, and to access their history input in the application \
-Rationale: to verify user identification and give data access for the exact owner \
-Dependency: FR1 
+**User Log-in/ Log-out** 
+   * Description: verify identification for users to get access to the functions their looking for depending on their role, and to access their history input in the application 
+   * Rationale: to verify user identification and give data access for the exact owner 
+   * Dependency: FR1 
 
 + ID: FR4 \
-*User (Manager) create/ edit menus* \
-Description: Users with manager role are able to create and edit the restaurant menu by adding food plate and customizing food plate information \
-Rationale: to create and edit menu/ food served in the restaurant  \
-Dependency: FR1, FR3 
+**User (Manager) create/ edit menus** 
+   * Description: Users with manager role are able to create and edit the restaurant menu by adding food plate and customizing food plate information 
+   * Rationale: to create and edit menu/ food served in the restaurant  
+   * Dependency: FR1, FR3 
 
 + ID: FR5 \
-**User (Manager) manage/edit other users' role (manager/employee/customer)** \
-Description: Users with manager role can decide which role other users should possess. There are three roles in the system: manager, employee and customer. Managers are able to manage, edit and choose the role for every account on the account list \
-Rationale: to give accurate and functional access for accounts \
-Dependency: FR1, FR3 
+**User (Manager) manage/edit other users' role (manager/employee/customer)** 
+   * Description: Users with manager role can decide which role other users should possess. There are three roles in the system: manager, employee and customer. Managers are able to manage, edit and choose the role for every account on the account list 
+   * Rationale: to give accurate and functional access for accounts 
+   * Dependency: FR1, FR3 
 
 + ID: FR6 \
-**Employees' information Access (for Manager)**\
-Description: Users with manager role can observe every other account information such as name, email address, phone number; in addition, if the role of the accounts are employee or manager, users with manager role can observe their schedule and salary. \
-Rationale: main function for manager role users, which is to manage and observe every other account information \ 
-Dependency: FR1, FR3 \
+**Employees' information Access (for Manager)**
+   * Description: Users with manager role can observe every other account information such as name, email address, phone number; in addition, if the role of the accounts are employee or manager, users with manager role can observe their schedule and salary. 
+   * Rationale: main function for manager role users, which is to manage and observe every other account information 
+   * Dependency: FR1, FR3 
 
 + ID: FR7 \
-**Daily orders'/ tables' information access (for Manager)**  \
-Description: Users with manager role can observe every previous or current table, dine-in order and to-go order information \
-Rationale: main function for manager role users, which is to manage and observe customers' order information \
-Dependency: FR1, FR3 \ 
+**Daily orders'/ tables' information access (for Manager)**  
+   * Description: Users with manager role can observe every previous or current table, dine-in order and to-go order information 
+   * Rationale: main function for manager role users, which is to manage and observe customers' order information 
+   * Dependency: FR1, FR3  
 
 + ID: FR8 \
-**Current Orders Access (for Manager/Employee)** \
-Description: Users with manager and employee role can create a new order/table, access to current available table information such as number of customers and its orders, or to-go information such as food ordered, customer waiting time, to edit, add or delete the information \
-Rationale: main function for manger and employee role users, which is to manage customers' order information\
-Dependency: FR1, FR3
+**Current Orders Access (for Manager/Employee)** 
+   * Description: Users with manager and employee role can create a new order/table, access to current available table information such as number of customers and its orders, or to-go information such as food ordered, customer waiting time, to edit, add or delete the information 
+   * Rationale: main function for manger and employee role users, which is to manage customers' order information
+   * Dependency: FR1, FR3
 
 + ID: FR9 \
-**Inventory Access (for Manager/Employee)** \
-Description: Users with manager and employee role can access to inventory information to edit, add, delete inventory items and numbers \
-Rationale: for manager and employee to keep track of the restaurant inventory \
-Dependency: FR1, FR3
+**Inventory Access (for Manager/Employee)** 
+   * Description: Users with manager and employee role can access to inventory information to edit, add, delete inventory items and numbers \
+   * Rationale: for manager and employee to keep track of the restaurant inventory 
+   * Dependency: FR1, FR3
 
 + ID: FR10 \
-**Order food (for Manager/Employee/Customer)** \
-Description: All users are able to make a food order through the application after they logging in to verify their identity; however, as users with customer role, they have to make payment before completing the order process \
-Rationale: main function that provide a functional service for all users to order the food conveniently and productively \
-Dependency: FR1, FR3
+**Order food (for Manager/Employee/Customer)** 
+   * Description: All users are able to make a food order through the application after they logging in to verify their identity; however, as users with customer role, they have to make payment before completing the order process 
+   * Rationale: main function that provide a functional service for all users to order the food conveniently and productively 
+   * Dependency: FR1, FR3
 
 + ID: FR11 \
-**Pay/Save Order (for Manager/Employee/Customer)** \
-Description: All users are able to make payment for an order through the application. After clicking pay, the order information will be saved in the database for supporting other functions of the application \
-Rationale: to finish and save an order \
-Dependency: FR1, FR3
+**Pay/Save Order (for Manager/Employee/Customer)** 
+   * Description: All users are able to make payment for an order through the application. After clicking pay, the order information will be saved in the database for supporting other functions of the application 
+   * Rationale: to finish and save an order 
+   * Dependency: FR1, FR3
 
+* ID: FR12 \
+**Customer Wait Time** 
+   * _Description:_ This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant. Calculations of this estimate will be stored onto the database. 
+   * _Dependency_: FR-H2, FR1
 
 ### 3.3 Non-functional Requirements
+* ID: FR-H1 \
+**Raspberry Pi 4 Hardware** 
+   * _Description:_ This is the main computing unit for the people detection feature. This project uses the Raspberry Pi 4 model B with 8GB RAM. The 4GB model will also be sufficient. The PiCam is also used as video stream input for the algorithm.
+   * _Dependency_: N/A 
+
+* ID: FR-H2 \
+**People Counting Algorithm** 
+   * _Description:_ Detects as how many people cross a boundary line and how many people exit that boundary to determine the number of people in the restaurant at any given moment. Base python program algorithm courtesy of [saimj7's project repo](https://github.com/saimj7/People-Counting-in-Real-Time). 
+   * _Dependency_: FR-H1, Python, Python libraries: schedule, numpy, argparse, imutils, dlib, opencv-python, scipy.
+
++ ID: NFR1 Password security (for Manager/Employee) \
+   * Description: Password that the manager/Employee uses should be a strong password (at least 8 characters,  at least 1 capital letter, at least 1 number, and at least 1 special character.) 
+   * Rationale: A strong password ensures that no one can access an employee/manager's respective account. 
+   * Dependency:
++ ID: NFR2 Real-Time Wait Time Estimates (for customers) \
+   * Description: The wait time estimate algorithm should update in real time or close to real time. 
+   * Rationale: Customers expect to know the current waiting time. This means that the wait time estimate algorithm should update in real time, or as close as possible, to ensure the customer gets accurate information. 
+   * Dependencies: FR-H3
+
 
 # 4. Prioritization
 
