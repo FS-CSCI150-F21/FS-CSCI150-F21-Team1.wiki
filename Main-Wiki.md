@@ -25,6 +25,7 @@ The database will contain information on most things restaurant related that wil
 The database will have many sub-tables for each respective aspect of the restaurant. Employee information, stock, customers, tables and orders will all be separated to allow for easier and faster manipulation.  
 
 # 3. Requirements
+### 3.1 UI Requirements
 
 + ID: UIR1 \
 **Home page/ Welcome page** 
