@@ -141,7 +141,7 @@ The database will have many sub-tables for each respective aspect of the restaur
    * Shift Hours: employee id (key, FK to Employees), date (key), time-in (key), time-out    
    * Pay-Check Hours: employee id (key, FK to Employees), two week period (key, denoted by Sunday date), hours accrued, wages, taxes taken  
    * Rationale: Organize and store data for application to retrieve and modify  
-   * Dependency: 
+   * Dependency: FR2, FR3, FR4, FR5, FR6, FR7, FR8, FR9, FR10, FR11, FR12, FR13
 
 + ID: FR2 \
 **User registration** 
