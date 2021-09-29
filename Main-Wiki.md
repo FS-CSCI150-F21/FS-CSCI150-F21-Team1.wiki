@@ -5,7 +5,7 @@
 This is a website service that allows interaction between customers and the restaurant employees, as well as providing privileged features for restaurant owners to manage their employees and resources. Through this website service, a customer will be able to see how long their estimated time in queue to be served, and the managers will have access features such as managing tables, orders, employee wages, etc.
 
 ### 1.2 Scope
-The program is designed with three user categories in mind, the customer, employee and restaurant manager. The employee and manager level will require login credentials. The customer program will only have limited features relevant to a customer, such as ordering, payment, menu display, as well as an estimated service time. The employee software will have everything the use has, but also access to incoming orders, table reservations, inventory supply, assigned tasks, etc. The manager has access to all features and and privileged ones such as employee wages, table layout editing.
+The program is designed with three user categories in mind, the customer, employee and restaurant manager. The employee and manager level will require login credentials. The customer program will only have limited features relevant to a customer, such as ordering, payment, menu display, as well as an estimated service time. The employee software will have everything the user has, but also access to incoming orders, table reservations, inventory supply, assigned tasks, etc. The manager has access to all features and and privileged ones such as employee wages, table layout editing.
 # 2. Description
 ### 2.1 Components
 The main components to the project are the client side user interface along with the database for data tracking and manipulation. The client user interface will be broken up into three levels for each type of user accessing it. Each level will have varying levels of access into the database.
@@ -205,7 +205,7 @@ The database will have many sub-tables for each respective aspect of the restaur
 
 * ID: FR12 \
 **Customer Wait Time** 
-   * Description: This builds on the on the people counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant. Calculations of this estimate will be stored onto the database. 
+   * Description: This builds on the people-counting algorithm above and incorporates timestamps to calculate an estimated wait time for the customer to be served at the restaurant. Calculations of this estimated time will be stored onto the database. 
    * Rationale: feature to attract more potential customers. 
    * Dependency: FR-H2, FR1
 
