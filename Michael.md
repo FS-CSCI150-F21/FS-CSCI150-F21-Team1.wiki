@@ -1,3 +1,5 @@
+notes: customers need to register an account (username and password) to order.  In time allows, we will implement a 4th user category called "guest," which can order without an account.
+
 # Software Requirements Specifications (SRS)
 # Section 1: Introduction  
 >1.1 Purpose  
