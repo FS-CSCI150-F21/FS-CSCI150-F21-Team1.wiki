@@ -242,18 +242,18 @@ The database will have many sub-tables for each respective aspect of the restaur
 
 | Date | Back-end | Front-end |
 | ----: | :--------: | :---------: |
-| 09/16             |Create prototype back end with node/postgreSQL         |Create test VUE page that communicates with backend|
-| 09/23            |Create heroku account and setup database               |Fetch data from heroku to display on front end|
+| 09/16             |Create prototype back end with xampp/apache/MySQL        |Create test page that communicates with backend database|
+| 09/23            |Create prototype database with phpMyAdmin              |Fetch data from database to display on front end|
 | 09/30           |Outline database structure                             |Outline theming and CSS|
-| 10/7              |Finalize database structure                            |Outline VUE component tree|
-| 10/14             |Outline backend API                                    |Finalize VUE component tree|
-| 10/21             |Create backend API in node starting with database      |Create home pages for each user type|
+| 10/7              |Finalize database structure                            |Outline website structure|
+| 10/14             |Outline backend API                                    |Finalize website structure|
+| 10/21             |Create backend API in starting with database      |Create home pages for each user type|
 | 10/28             |Create distinct accounts with varied privileges        |Create pages to view database information|
-| 11/4              |Create employee management methods                     |Create VUE components that are used by all levels|
-| 11/11             |Add account system for customers                       |Create distinct VUE components for customers|
-| 11/18             |Add manager and employee functionality                 |Create distinct VUE components for manager/employee level|
+| 11/4              |Create employee management methods                     |Add functionality between all users|
+| 11/11             |Add account system for customers                       |Add functionality for customers|
+| 11/18             |Add manager and employee functionality                 |Add functionality for manager/employee level|
 | 11/15 *(Thanksgiving)*|-|-
-| 11/30|Deploy to heroku|Finalize theming and CSS
+| 11/30|Deploy to webservice|Finalize theming and CSS
 | 12/2 Presentation |-|-
 | 12/7 Presentation |-|-
 </div>
