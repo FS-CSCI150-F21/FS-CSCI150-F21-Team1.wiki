@@ -31,7 +31,8 @@ The database will have many sub-tables for each respective aspect of the restaur
 **Home page/ Welcome page** 
    * Description: a welcome page for greeting users to the application, displaying some overview or quote about the application and providing options for users to logging in if he/she already has the account or registering a new account if they are new to the application. 
    * Rationale: home page where the application starts with
-   * Dependency: 
+   * Dependency:    
+![Wireframe - Home](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d23e7b59af8a73ba14ae8c315dc20de36926aefe/Wireframes/Home.png)
 
 + ID: UIR2 \
 **Log-in page** 
