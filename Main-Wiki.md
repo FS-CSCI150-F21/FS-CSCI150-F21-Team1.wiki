@@ -38,12 +38,13 @@ The database will have many sub-tables for each respective aspect of the restaur
 **Log-in page** 
    * Description: a page where users can input their username and password for being identified. The users are required to provide a registered account to log in. If the input account exists, the users will then be sent to the main page. If not, there will be alerts for wrong access.  
    * Rationale: for identification by username and password
+![Log-in Page](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/Login.png)
 
 + ID: UIR3 \
 **Register page** 
    * Description: a page where users are asked to fill out a form of first name, last name, username, password, email and phone number to create an account/ their identity to log in to the page
    * Rationale: for creating identification by first name, last name, username, password, email and phone number
-
+![Registration Page](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/Signup.png)
   ### Separate Portals
      ***Log in page will lead to three main pages depending on each user's role, Manager/Employee/Customer.***
 
@@ -55,120 +56,120 @@ The database will have many sub-tables for each respective aspect of the restaur
         * Description: displaying options to head to other functional pages such as employee information, customer information, inventory information, 
           table/order information, menu, restaurant layout, making a to-go order, making a dine-in order
         * Rationale: main page for admin to choose and access the manager functionalities
-
+![Manager Portal](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/ManagerPortal.png)
      + ID: UIR5 \
      **Employee Information** 
         * Description: displaying employee information such as name, email address, phone number, log in and log out schedules, handling orders
         * Rationale: for manager to keep track employee information
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/EmployeeProfile.png)
      + ID: UIR6 \
      **Customer Information** 
         * Description: displaying employee information such as name, email address, phone number, orders
         * Rationale: for manager to keep track customer information
-     
+     ![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/CustomerProfile.png)
      + ID: UIR7 \
      **Order/ Table Information** 
         * Description: displaying order and table information such as the ordered food, time ordered is placed, the number of people (if it is a table), 
           and the arrival time and finished time of the table
         * Rationale: for manager to keep track order and table information
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/orders.png)
      + ID: UIR8 \
      **Menu Editor** 
         * Description: displaying menu and giving manager users options to edit it such as removing, adding and customizing food/ drink information.
         * Rationale: for manager to edit the menu
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/MenuEditor.png)
      + ID: UIR9 \
      **Restaurant Layout Editor** 
         * Description: displaying the restaurant's layout and giving manager users options to edit it. The restaurant will appear as a square or 
           rectangle with grids. Manager users are able to choose a grid to place a table, remove a table or customize table information such as maximum 
           number of people the table can have
         * Rationale: for manager to edit the restaurant layout
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/RestaurantLayout.png)
      ### Employee
      + ID: UIR10 \
      **Employee page** 
         * Description: displaying options to head to other functional pages such as current order/ table information, inventory, make a to-go order, 
         restaurant seating layout, make a dine-in order
         * Rationale: main page for admin to choose and access the employee functionalities
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/EmployeePortal.png)
      + ID: UIR11 \
      **Current Order/ Table Information** 
         * Description: displaying current order and table information such as the ordered food, time ordered is placed, the number of people (if it is a 
           table), and the arrival time of the table
         * Rationale: for employee to keep track current order and table information
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/orders.png)
      + ID: UIR12 \
      **Restaurant Layout** 
         * Description: displaying the restaurant's layout and letting employee to choose a table for inputting new table information or making food/drink 
           order
         * Rationale: for employee to oversee the restaurant table layout, available/ unavailable seats, so through that he/she can have further action 
           such as choosing a table for inputting new table information or making food/drink order
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/RestaurantLayout.png)
      ### Manager, Employee
      + ID: UIR13 \
      **Make Dine-in Order** 
         * Description: displaying menu and giving options for manager and employee to add and remove food/drink order for tables (dine-in)
         * Rationale: for manager and employee to make dine-in food/drink order
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/create%20order.png)
      + ID: UIR14 \
      **Inventory** 
         * Description: displaying updated restaurant inventory
         * Rationale: for manage and employee to keep track the inventory
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/Inventory%20page.png)
      ### Customer 
      + ID: UIR15 \
      **Customer page** 
         * Description: displaying waiting time for dine-in and for to-go order, and also an option to make a to-go order through the application
         * Rationale: main page for customer to see the restaurant waiting time and make order online
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/CustomerPortal.png)
      ### Manager, Employee, Customer 
      + ID: UIR16 \
      **Menu/ Make To-go Order** 
         * Description: displaying menu (food, prices) and giving options for manager and employee to add and remove food/drink order for to-go
         * Rationale: for manager, employee and customer to make to-go food/drink order
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/create%20order.png)
 ## 3.2 Functional Requirements
 + ID: FR1 \
 **Employee Schedule**  
    * Description: Shows weekly scheduled hours for all employees as table data.  Can browse history to see previous weeks' schedules.  Can select specific employee to highlight his hours. 
    * Dependency: FR13
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/EmployeeSchedule.png)
 + ID: FR2 \
 **User registration** 
    * Description: Users are able to create a new account with a default role as a customer by providing first name, last name, email address, phone, id and password. 
    * Rationale: to create an identification for the user  
    * Dependency: FR13
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/Signup.png)
 + ID: FR3 \
 **User Log-in/ Log-out** 
    * Description: verify identification for users to get access to the functions their looking for depending on their role, and to access their history input in the application 
    * Rationale: to verify user identification and give data access for the exact owner 
    * Dependency: FR13
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/Login.png)
 + ID: FR4 \
 **User (Manager) create/ edit menus** 
    * Description: Users with manager role are able to create and edit the restaurant menu by adding food plate and customizing food plate information
    * Rationale: to create and edit menu/ food served in the restaurant  
    * Dependency: FR3, FR13
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/MenuEditor.png)
 + ID: FR5 \
 **User (Manager) manage/edit other users' role (manager/employee/customer)** 
    * Description: Users with manager role can decide which role other users should possess. There are three roles in the system: manager, employee and customer. Managers are able to manage, edit and choose the role for every account on the account list 
    * Rationale: to give accurate and functional access for accounts 
    * Dependency: FR3, FR13
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/manage%20users.png)
 + ID: FR6 \
 **Employees' information Access (for Manager)**
    * Description: Users with manager role can observe every other account information such as name, email address, phone number; in addition, if the role of the accounts are employee or manager, users with manager role can observe their schedule and salary. 
    * Rationale: main function for manager role users, which is to manage and observe every other account information 
    * Dependency: FR3, FR13
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/EmployeeProfile.png)
 + ID: FR7 \
 **Daily orders'/ tables' information access (for Manager)**  
    * Description: Users with manager role can observe every previous or current table, dine-in order and to-go order information 
    * Rationale: main function for manager role users, which is to manage and observe customers' order information 
    * Dependency: FR3, FR13
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/orders.png)
 + ID: FR8 \
 **Current Orders Access (for Manager/Employee)** 
    * Description: Users with manager and employee role can create a new order/table, access to current available table information such as number of customers and its orders, or to-go information such as food ordered, customer waiting time, to edit, add or delete the information 
@@ -180,13 +181,13 @@ The database will have many sub-tables for each respective aspect of the restaur
    * Description: Users with manager and employee role can access to inventory information to edit, add, delete inventory items and numbers 
    * Rationale: for manager and employee to keep track of the restaurant inventory 
    * Dependency: FR3, FR13
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/Inventory%20page.png)
 + ID: FR10 \
 **Order food (for Manager/Employee/Customer)** 
    * Description: All users are able to make a food order through the application after they logging in to verify their identity; however, as users with customer role, they have to make payment before completing the order process 
    * Rationale: main function that provide a functional service for all users to order the food conveniently and productively 
    * Dependency: FR3, FR13
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/create%20order.png)
 + ID: FR11 \
 **Pay/Save Order (for Manager/Employee/Customer)** 
    * Description: All users are able to make payment for an order through the application. After clicking pay, the order information will be saved in the database for supporting other functions of the application 
@@ -210,7 +211,7 @@ The database will have many sub-tables for each respective aspect of the restaur
    * Description: Users will be able to claim a table for a future date and time.
    * Rationale: Enables customers to avoid possibly large wait times.
    * Dependency: FR13 
-
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/reservation%20page.png)
 ## 3.3 Non-functional Requirements
 * ID: FR-H1 \
 **Raspberry Pi 4 Hardware** 
