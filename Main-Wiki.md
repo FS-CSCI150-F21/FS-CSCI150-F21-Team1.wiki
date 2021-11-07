@@ -275,5 +275,9 @@ The database will have many sub-tables for each respective aspect of the restaur
 # 5. Diagrams
 
 ### 5.1 Use Case Diagram
+![Use Case Diagram - Guest](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/1226e686a4b38fe7b4361f8bad8feb9af76e9f3e/wiki_resources/UseCaseDiagrams/UseCaseDiagram0Guest.jpeg)
+![Use Case Diagram = Customer](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/1226e686a4b38fe7b4361f8bad8feb9af76e9f3e/wiki_resources/UseCaseDiagrams/UseCaseDiagram1Customer.jpeg)
+![Use Case Diagram - Employee](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/1226e686a4b38fe7b4361f8bad8feb9af76e9f3e/wiki_resources/UseCaseDiagrams/UseCaseDiagram2Employee.jpeg)
+![Use Case Diagram - Manager](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/1226e686a4b38fe7b4361f8bad8feb9af76e9f3e/wiki_resources/UseCaseDiagrams/UseCaseDiagram3Manager.jpeg)
 ### 5.2 Class Diagram
 ### 5.3 Sequence Diagram
