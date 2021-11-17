@@ -286,4 +286,7 @@ The database will have many sub-tables for each respective aspect of the restaur
 ![Use Case Diagram - Employee](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/1226e686a4b38fe7b4361f8bad8feb9af76e9f3e/wiki_resources/UseCaseDiagrams/UseCaseDiagram2Employee.jpeg)
 ![Use Case Diagram - Manager](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/1226e686a4b38fe7b4361f8bad8feb9af76e9f3e/wiki_resources/UseCaseDiagrams/UseCaseDiagram3Manager.jpeg)
 ### 5.2 Class Diagram
+![Class Diagram](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/6db90fd356e5d332971a8949492907e0a542d631/wiki_resources/Class_Diagram.jpeg)
 ### 5.3 Sequence Diagram
+![Sequence Diagram - ViewSelectOrder](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/6db90fd356e5d332971a8949492907e0a542d631/wiki_resources/SequenceDiagrams/Sequence_Diagram_ViewSelectOrder.jpeg)
+![Sequence Diagram - Login Place Order](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/6db90fd356e5d332971a8949492907e0a542d631/wiki_resources/SequenceDiagrams/Sequence_Diagrams_LoginPlaceOrder.jpeg)
