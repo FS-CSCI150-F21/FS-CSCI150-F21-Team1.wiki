@@ -237,6 +237,12 @@ The database will have many sub-tables for each respective aspect of the restaur
    * Rationale: Customers expect to know the current waiting time. This means that the wait time estimate algorithm should update in real time, or as close as possible, to ensure the customer gets accurate information. 
    * Dependencies: FR-H3
 
++ ID: NFR3 \
+**Intuitive Navigation **
+    * Users should not need more than two clicks to get to a desired destination, and it should not take longer than 2 seconds to determine the route.
+    * Rationale: Users do not like to be confused or exasperated over trivial matters.
+    * Dependencies:  UIR4, UIR5, UIR6    
+
 ## 3.4 Logical Database Requirements
 ### 3.4.1 Data entities and their relationships
    * Reservations: reservation # (key), time, party size, table #, party name, user id (could be same as party name if self made, would be employee's id otherwise)   
