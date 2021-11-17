@@ -238,7 +238,7 @@ The database will have many sub-tables for each respective aspect of the restaur
    * Dependencies: FR-H3
 
 + ID: NFR3 \
-**Intuitive Navigation **
+**Intuitive Navigation**
     * Users should not need more than two clicks to get to a desired destination, and it should not take longer than 2 seconds to determine the route.
     * Rationale: Users do not like to be confused or exasperated over trivial matters.
     * Dependencies:  UIR4, UIR5, UIR6    
@@ -246,7 +246,7 @@ The database will have many sub-tables for each respective aspect of the restaur
 ## 3.4 Logical Database Requirements
 ### 3.4.1 Data entities and their relationships
    * Reservations: reservation # (key), time, party size, table #, party name, user id (could be same as party name if self made, would be employee's id otherwise)   
-   * Orders: order # (key), date (key), total cost, tip, time ticket opened, time ticket closed, party size, reservation # (FK to Reservations, null if walk-in), dine-in or to-go, server id, table #   
+   * Orders: order # (key), date/time created, date/time modified, date/time closed, total cost, tip, party size, reservation # (FK to Reservations, null if walk-in), dine-in or to-go, server id, table #, items ordered, status, items prep time, customer username, server username       
    * Kitchen: date (key), item # (key), item name, Order # (FK to Orders), time ordered, time prepared (cooked, prepared, mixed), time served, status (ordered, prepared, served)   
    * Menu: item name (key), item #, picture name, price, descriptions, times ever ordered (used to calculate popularity: # of times ordered divided by number of item type), item type (beverage, appetizer, children's entree, entree, dessert)  
    * Supplies: item name (key) (food ingredients, receipt paper, dishwasher soap, etc.), item category, quantity in stock, last shipment received date  
