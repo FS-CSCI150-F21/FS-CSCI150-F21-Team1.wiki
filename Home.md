@@ -226,7 +226,7 @@ The database will have many sub-tables for each respective aspect of the restaur
    * Dependency: FR-H1, Python, Python libraries: schedule, numpy, argparse, imutils, dlib, opencv-python, scipy.
 
 + ID: NFR1 \
-**Password security (for Manager/Employee)**
+**Password security (for Manager/Employee/Customer)**
    * Description: Password that the manager/employee uses should be a strong password (at least 8 characters,  at least 1 capital letter, at least 1 number, and at least 1 special character.) 
    * Rationale: A strong password ensures that no one can access an employee/manager's respective account. 
    * Dependency: FR2
