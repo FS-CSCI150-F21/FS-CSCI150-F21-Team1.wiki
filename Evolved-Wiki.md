@@ -223,7 +223,6 @@ The database will have many sub-tables for each respective aspect of the restaur
    * Description: Allows employees and managers to view historical order records.
    * Rationale: Enables managers to observe patterns in data, or assist customers with complaints (refund their order).
    *Dependency: FR4, FR8, FR10, FR11
-![Closed Orders Wireframe](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/6d454a888d5c18fd1e15bd5727263079dd69d688/wiki_resources/Wireframes/orders.png)
 
 ## 3.3 Non-functional Requirements
 * ID: FR-H1 \
