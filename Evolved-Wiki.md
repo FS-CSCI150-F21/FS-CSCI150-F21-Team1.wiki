@@ -165,7 +165,7 @@ The database will have many sub-tables for each respective aspect of the restaur
    * Dependency: FR3, FR13
 ![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/EmployeeProfile.png)
 + ID: FR7 \
-**Restaurant Layout (for Manager)**  
+**Restaurant Layout Editor (for Manager)**  
    * Description: Users with manager role can edit table layout of restaurant.
    * Rationale: A virtual tool to help managers best organize the physical space for seating, access to restrooms, and to entrances/exits.
    * Dependency: FR3, FR13
