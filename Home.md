@@ -215,13 +215,14 @@ The database will have many sub-tables for each respective aspect of the restaur
 ## 3.3 Non-functional Requirements
 * ID: FR-H1 \
 **Raspberry Pi 4 Hardware** 
-   * Description: This is the main computing unit for the people detection feature. This project uses the Raspberry Pi 4 model B with 8GB RAM. The 4GB model will also be sufficient. The PiCam is also used as video stream input for the algorithm.
+   * Description: This is the main computing unit for the people detection feature. This project uses the Raspberry Pi 4 model B with 8GB RAM. The 4GB model will also be sufficient. The PiCam is also used as video stream input for the algorithm. The hardware unit must be up and functional for at least 95% of the time during restaurant open hours.
    * Rationale: reference hardware for manager setup. 
    * Dependency: N/A 
 
+![Raspberry Pi Hardware and Camera](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/main/wiki_resources/picamera.jpg)
 * ID: FR-H2 \
 **People Counting Algorithm** 
-   * Description: Detects how many people cross a boundary line and how many people exit that boundary to determine the number of people in the restaurant at any given moment. Base python program algorithm courtesy of [saimj7's project repo](https://github.com/saimj7/People-Counting-in-Real-Time). 
+   * Description: Detects how many people cross a boundary line and how many people exit that boundary to determine the number of people in the restaurant at any given moment. Base python program algorithm courtesy of [saimj7's project repo](https://github.com/saimj7/People-Counting-in-Real-Time). This algorithm should give at least 90% accuracy detection.
    * Rationale: modifying a pretrained model is much more faster and efficient than building one from scratch. 
    * Dependency: FR-H1, Python, Python libraries: schedule, numpy, argparse, imutils, dlib, opencv-python, scipy.
 
@@ -234,7 +235,7 @@ The database will have many sub-tables for each respective aspect of the restaur
 + ID: NFR2 \
 **Real-Time Wait Time Estimates (for customers)**
    * Description: The wait time estimate algorithm should update in real time or close to real time. 
-   * Rationale: Customers expect to know the current waiting time. This means that the wait time estimate algorithm should update in real time, or as close as possible, to ensure the customer gets accurate information. 
+   * Rationale: Customers expect to know the current waiting time. This means that the wait time estimate algorithm should update in real time, or as close as possible, to ensure the customer gets accurate information. This algorithm should yield an approximation precision within 20% of the actual wait time.
    * Dependencies: FR-H3
 
 + ID: NFR3 \
