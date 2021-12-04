@@ -289,5 +289,5 @@ The database will have many sub-tables for each respective aspect of the restaur
 ### 5.2 Class Diagram
 ![Class Diagram](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/6db90fd356e5d332971a8949492907e0a542d631/wiki_resources/Class_Diagram.jpeg)
 ### 5.3 Sequence Diagram
-![Sequence Diagram - ViewSelectOrder](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/6db90fd356e5d332971a8949492907e0a542d631/wiki_resources/SequenceDiagrams/Sequence_Diagram_ViewSelectOrder.jpeg)
+![Sequence Diagram - View Current Orders Edit Order](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/0595d0eb76b0b4b7150e190a61ec3d5c8d11a2aa/wiki_resources/SequenceDiagrams/Sequence_Diagram_ViewCurrentOrdersEditOrder.jpeg)
 ![Sequence Diagram - Login Place Order](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/6db90fd356e5d332971a8949492907e0a542d631/wiki_resources/SequenceDiagrams/Sequence_Diagrams_LoginPlaceOrder.jpeg)
