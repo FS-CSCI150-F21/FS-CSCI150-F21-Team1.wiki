@@ -228,7 +228,7 @@ The database will have many sub-tables for each respective aspect of the restaur
 
 + ID: NFR1 \
 **Password security (for Manager/Employee/Customer)**
-   * Description: Password that the manager/employee uses should be a strong password (at least 8 characters,  at least 1 capital letter, at least 1 number, and at least 1 special character.) 
+   * Description: Password that the manager/employee uses should be a strong password (at least 8 characters,  at least 1 capital letter, at least 1 number, and at least 1 special character.) Passwords are also stored in the database in a hash form so that only the user can know the password.
    * Rationale: A strong password ensures that no one can access an employee/manager's respective account. 
    * Dependency: FR2
 
