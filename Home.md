@@ -160,8 +160,8 @@ The database will have many sub-tables for each respective aspect of the restaur
 ![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/manage%20users.png)
 + ID: FR6 \
 **Employees' information Access (for Manager)**
-   * Description: Users with manager role can observe every other account information such as name, email address, phone number; in addition, if the role of the accounts are employee or manager, users with manager role can observe their schedule and salary. 
-   * Rationale: main function for manager role users, which is to manage and observe every other account information 
+   * Description: Users with manager role can keep track and make changes on employee' account information such as name, email address, phone number and wages.
+   * Rationale: Access employees' information for name, contact and better management. 
    * Dependency: FR3, FR13
 ![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/EmployeeProfile.png)
 + ID: FR7 \
@@ -212,6 +212,14 @@ The database will have many sub-tables for each respective aspect of the restaur
    * Rationale: Enables customers to avoid possibly large wait times.
    * Dependency: FR13 
 ![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/reservation%20page.png)
+
++ ID: FR15 \
+**Customer' information Access (for Manager)**
+   * Description: Users with manager role can observe customers' account information such as name, email address, phone number.
+   * Rationale: Access customers' information for name, contact and better services. 
+   * Dependency: FR3, FR13
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/EmployeePortal.png)
+
 ## 3.3 Non-functional Requirements
 * ID: FR-H1 \
 **Raspberry Pi 4 Hardware** 
