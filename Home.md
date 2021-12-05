@@ -218,7 +218,7 @@ The database will have many sub-tables for each respective aspect of the restaur
    * Description: Users with manager role can observe customers' account information such as name, email address, phone number.
    * Rationale: Access customers' information for name, contact and better services. 
    * Dependency: FR3, FR13
-![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/EmployeePortal.png)
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/CustomerProfile.png)
 
 ## 3.3 Non-functional Requirements
 * ID: FR-H1 \
