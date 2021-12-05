@@ -130,8 +130,8 @@ The database will have many sub-tables for each respective aspect of the restaur
 ![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/create%20order.png)
 ## 3.2 Functional Requirements
 + ID: FR1 \
-**Employee Schedule**  
-   * Description: Shows weekly scheduled hours for all employees as table data.  Can browse history to see previous weeks' schedules.  Can select specific employee to highlight his hours. 
+**Employee Timesheet**  
+   * Description: Show employees' clock in and clock out time. 
    * Dependency: FR13
 ![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/EmployeeSchedule.png)
 + ID: FR2 \
