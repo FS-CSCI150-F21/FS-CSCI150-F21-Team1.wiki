@@ -226,6 +226,13 @@ The database will have many sub-tables for each respective aspect of the restaur
    * Dependency: FR3, FR13
 ![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/CustomerProfile.png)
 
++ ID: FR16 \
+**Edit Settings (for Manager)**
+   * Description: edit the core settings of the restaurant information page
+   * Rationale: allow for easy changes to the restaurants time and days open
+   * Dependency: FR13
+
+
 ## 3.3 Non-functional Requirements
 * ID: FR-H1 \
 **Raspberry Pi 4 Hardware** 
