@@ -128,6 +128,11 @@ The database will have many sub-tables for each respective aspect of the restaur
         * Description: displaying menu (food, prices) and giving options for manager and employee to add and remove food/drink order for to-go
         * Rationale: for manager, employee and customer to make to-go food/drink order
 ![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/d8f9a0e482ac8b55ccb746b113e8ce97d4e6e031/Wireframes/create%20order.png)
+ 
+     + ID: UIR17 \
+     **About Page** 
+        * Description: displays basic information regarding the restaurant that anyone can view
+        * Rationale: allows for initial customers to view information about the restaurant to plan their visit
 ## 3.2 Functional Requirements
 + ID: FR1 \
 **Employee Timesheet**  
