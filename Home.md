@@ -232,6 +232,12 @@ The database will have many sub-tables for each respective aspect of the restaur
    * Rationale: allow for easy changes to the restaurants time and days open
    * Dependency: FR13
 
++ ID: FR17 \
+**Contact/View Messages**
+   * Description: a system for customer to send messages to the restaurant to provide feedback and comments
+   * Rationale: allows for the manager to have a easy system to manage and view feedback they can take into consideration
+   * Dependency: FR13
+
 
 ## 3.3 Non-functional Requirements
 * ID: FR-H1 \
