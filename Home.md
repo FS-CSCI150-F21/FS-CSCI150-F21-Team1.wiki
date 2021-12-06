@@ -131,7 +131,8 @@ The database will have many sub-tables for each respective aspect of the restaur
 ## 3.2 Functional Requirements
 + ID: FR1 \
 **Employee Timesheet**  
-   * Description: Show employees' clock in and clock out time. 
+   * Description: Users with manager role can see and edit employees' clock in and clock out time, and users with employee role can see their own clock in and clock out time record.
+   * Rationale: keep track of employee working hours
    * Dependency: FR13
 ![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team1/blob/main/wiki_resources/Wireframes/EmployeeTimesheet.png)
 + ID: FR2 \
